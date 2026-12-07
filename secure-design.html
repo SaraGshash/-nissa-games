@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#040311">
+<title>التصميم الآمن — Secure by Design</title>
+<meta name="description" content="لعبة توعوية من نيسا — الهيئة الوطنية لأمن وسلامة المعلومات: قرارات تصميم حقيقية لبوابة خدمات، من المتطلبات إلى الإطلاق، وفق مبادئ Secure by Design. بالعربية والإنجليزية.">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;500;600;700&family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>try{var __l=localStorage.getItem('sbsdLang')||'ar';document.documentElement.lang=__l;document.documentElement.dir=__l==='ar'?'rtl':'ltr';}catch(e){}</script>
+<style>
+/* ==================================================================
+   CYBER THEME — ported from the user's tailwind.config.js + index.css
+   (shadcn-style HSL tokens, Orbitron/Rajdhani/Noto Kufi Arabic,
+   cyan grid background, cyber-card glass, neon text, btn-cyber).
+   No Tailwind runtime: one file, works offline (system font fallback).
+   Hex values computed from the HSL tokens (scripts/hsl_calc.py).
+   ================================================================== */
+:root{
+  /* user's tokens (same names + values as index.css :root) */
+  --background:245 70% 4%; --foreground:240 20% 85%;
+  --card:235 50% 9%; --card-foreground:240 20% 85%;
+  --popover:235 50% 8%; --popover-foreground:240 20% 85%;
+  --primary:186 100% 50%; --primary-foreground:245 70% 4%;
+  --secondary:277 100% 50%; --secondary-foreground:240 20% 98%;
+  --muted:235 30% 25%; --muted-foreground:235 20% 60%;
+  --accent:186 100% 50%; --accent-foreground:245 70% 4%;
+  --destructive:348 100% 50%; --destructive-foreground:240 20% 98%;
+  --border:235 30% 18%; --input:235 30% 15%; --ring:186 100% 50%;
+  --radius:0.75rem;
+  /* hex aliases (hsl() of the tokens) */
+  --cyan:#00E5FF; --cyanL:#40ECFF; --vio:#9D00FF; --vioL:#BF59FF;
+  --ok:#00FF88; --bad:#FF0033; --badL:#FF4C70;
+  --txt:#D1D1E0; --dim:#8588AD; --line:#20223C;
+  --mono:ui-monospace,Menlo,Consolas,"Noto Kufi Arabic",monospace;
+}
+*{box-sizing:border-box;border-color:hsl(var(--border))}
+html{scroll-behavior:smooth}
+body{margin:0;background-color:hsl(var(--background));
+  background-image:linear-gradient(rgba(0,240,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(0,240,255,.03) 1px,transparent 1px);
+  background-size:40px 40px;color:var(--txt);
+  font:16px/1.75 "Rajdhani","Noto Kufi Arabic",system-ui,"Segoe UI",Tahoma,sans-serif;min-height:100vh}
+h1,h2,h3{font-family:"Orbitron","Noto Kufi Arabic",sans-serif}
+::-webkit-scrollbar{width:6px}
+::-webkit-scrollbar-track{background:hsl(var(--background))}
+::-webkit-scrollbar-thumb{background:rgba(0,240,255,.3);border-radius:3px}
+
+/* user's component classes (kept 1:1 for the React port) */
+.container{margin-inline:auto;max-width:80rem;padding-inline:1rem}
+.cyber-card{border-radius:1rem;background-color:rgba(12,14,36,.7);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(0,240,255,.15);box-shadow:0 4px 30px rgba(0,0,0,.3);padding:1.5rem;transition:all .3s ease}
+.cyber-card:hover{border-color:rgba(0,240,255,.5);box-shadow:0 8px 40px rgba(0,240,255,.15);transform:translateY(-4px)}
+.neon-text{color:var(--cyan);text-shadow:0 0 7px rgba(0,240,255,.6),0 0 20px rgba(0,240,255,.3)}
+.neon-text-purple{color:var(--vioL);text-shadow:0 0 7px rgba(180,0,255,.6),0 0 20px rgba(180,0,255,.3)}
+.neon-text-green{color:#00ff88;text-shadow:0 0 7px rgba(0,255,136,.6),0 0 20px rgba(0,255,136,.3)}
+.cyber-glow{box-shadow:0 0 15px rgba(0,240,255,.4)}
+.btn-cyber{position:relative;padding:12px 32px;border:1px solid var(--cyan);border-radius:8px;background:rgba(0,240,255,.08);color:var(--cyan);font-family:"Orbitron","Noto Kufi Arabic",sans-serif;font-weight:600;font-size:.85rem;cursor:pointer;transition:all .3s;letter-spacing:.5px;text-transform:uppercase}
+.btn-cyber:hover{background:rgba(0,240,255,.18);box-shadow:0 0 20px rgba(0,240,255,.3);transform:translateY(-2px)}
+html[lang="ar"] .btn-cyber{letter-spacing:0}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.animate-float{animation:float 3s ease-in-out infinite}
+@keyframes pulse-glow{0%,100%{box-shadow:0 0 10px rgba(0,240,255,.3)}50%{box-shadow:0 0 25px rgba(0,240,255,.7)}}
+.animate-pulse-glow{animation:pulse-glow 2s infinite}
+@keyframes slideUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+.animate-slideUp{animation:slideUp .5s ease forwards}
+
+.wrap{max-width:920px;margin:0 auto;padding:18px 14px 40px}
+.screen{display:none}.screen.on{display:block;animation:slideUp .45s ease}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font:600 12px var(--mono);letter-spacing:.06em;color:var(--dim);text-transform:uppercase;margin-bottom:4px}
+html[lang="ar"] .topbar{letter-spacing:normal}
+.logo-mark{height:28px;width:auto;flex:none;filter:drop-shadow(0 2px 6px rgba(0,0,0,.45))}
+.logo-hero{display:block;margin:2px auto 8px;height:clamp(88px,16vw,150px);width:auto;filter:drop-shadow(0 10px 28px rgba(0,0,0,.55)) drop-shadow(0 0 22px rgba(0,240,255,.35));animation:float 3s ease-in-out infinite}
+.logo-end{display:block;margin:0 auto 10px;height:48px;width:auto;opacity:.95}
+.badge{background:linear-gradient(135deg,hsl(277 75% 10%),hsl(277 90% 38%));color:hsl(272 100% 82%);border:1px solid rgba(157,0,255,.45);border-radius:999px;padding:3px 10px;white-space:nowrap;box-shadow:0 0 12px rgba(157,0,255,.2)}
+.langsw{margin-inline-start:auto;display:flex;background:rgba(4,3,17,.8);border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.langsw button{border:none;background:none;color:var(--dim);font:600 .8rem inherit;font-family:inherit;padding:5px 13px;cursor:pointer;transition:color .2s}
+.langsw button.on{background:linear-gradient(135deg,hsl(186 100% 45%),var(--cyan));color:#040311;box-shadow:0 0 14px rgba(0,229,255,.35)}
+.card{border-radius:1rem;background-color:rgba(12,14,36,.7);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(0,240,255,.15);box-shadow:0 4px 30px rgba(0,0,0,.3);padding:20px;margin:12px 0;transition:border-color .3s,box-shadow .3s}
+.card:hover{border-color:rgba(0,240,255,.35);box-shadow:0 8px 40px rgba(0,240,255,.1)}
+h1{font-size:clamp(1.5rem,5vw,2.2rem);line-height:1.3;font-weight:700;color:var(--txt);margin:0 0 4px;letter-spacing:-.01em}
+html[lang="ar"] h1{letter-spacing:0}
+h2{font-size:1.25rem;font-weight:700;color:var(--txt);margin:0 0 8px}
+h3{font-size:1rem;font-weight:700;color:var(--cyanL);margin:18px 0 6px}
+.sub{color:var(--cyanL);font:600 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px}
+html[lang="ar"] .sub{letter-spacing:normal}
+.intro{color:hsl(235 18% 72%);margin:6px 0}
+.btn{display:inline-block;border:1px solid transparent;background:linear-gradient(180deg,hsl(186 100% 40%),var(--cyan));color:#040311;font-family:"Orbitron","Noto Kufi Arabic",sans-serif;font-weight:700;font-size:15px;line-height:1;padding:12px 22px;border-radius:10px;cursor:pointer;text-align:center;letter-spacing:.04em;box-shadow:0 0 22px rgba(0,229,255,.35);transition:box-shadow .25s,transform .15s}
+html[lang="ar"] .btn{letter-spacing:0}
+.btn:hover{box-shadow:0 0 32px rgba(0,229,255,.55);transform:translateY(-2px)}
+.btn.ghost{background:rgba(0,240,255,.08);color:var(--cyan);border-color:var(--cyan);box-shadow:none}
+.btn.ghost:hover{background:rgba(0,240,255,.18);box-shadow:0 0 20px rgba(0,240,255,.3)}
+.btn.small{padding:7px 12px;font-size:13px}
+.btn.wide{display:block;width:100%;margin-top:12px;animation:pulse-glow 2.5s infinite}
+.btn:disabled{opacity:.45;cursor:not-allowed;transform:none;box-shadow:none}
+input{width:100%;background:rgba(4,3,17,.8);border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:12px 14px;font:inherit;margin:10px 0;outline:none;transition:border-color .2s,box-shadow .2s}
+input:focus{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(0,229,255,.2)}
+.rowbtns{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
+.chip{display:inline-block;margin-top:10px;color:var(--dim);font:600 12px var(--mono)}
+.hud{display:flex;gap:14px;flex-wrap:wrap;font:600 12px var(--mono);color:var(--dim);text-transform:uppercase;letter-spacing:.06em;margin:6px 0}
+html[lang="ar"] .hud{letter-spacing:normal}
+.stat b{color:var(--txt);margin-inline-start:4px}
+.timer{height:6px;background:rgba(4,3,17,.8);border-radius:3px;margin:8px 0 14px;overflow:hidden;border:1px solid var(--line)}
+.timer i{display:block;height:100%;width:100%;background:linear-gradient(90deg,hsl(186 100% 32%),var(--cyan) 55%,var(--vio))}
+.timer.low i{background:var(--bad)}
+.prompt{font:600 1.05rem/1.5 inherit;color:var(--txt);margin:2px 0 10px}
+.statement{background:rgba(4,3,17,.6);border:1px dashed rgba(0,240,255,.25);border-radius:10px;padding:12px 14px;color:var(--txt);margin:6px 0 12px}
+.note{color:var(--dim);font-size:12.5px;margin:0 0 10px}
+.goal{background:rgba(0,240,255,.10);border:1px solid rgba(0,240,255,.25);color:var(--cyanL);border-radius:10px;padding:10px 12px;font-size:14px;margin:4px 0 12px}
+.opt{display:block;width:100%;text-align:start;background:rgba(11,13,34,.75);border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:12px 14px;margin:8px 0;cursor:pointer;font:600 15px/1.5 inherit;transition:border-color .25s,background .25s,box-shadow .25s}
+.opt:hover:not(:disabled){border-color:var(--cyan);background:rgba(0,229,255,.07);box-shadow:0 0 18px rgba(0,229,255,.15)}
+.opt.tfb{display:inline-block;width:auto;min-width:120px;margin-inline-end:10px}
+.opt.right{border-color:var(--ok);background:rgba(0,255,136,.10);box-shadow:0 0 18px rgba(0,255,136,.18)}
+.opt.wrongpick{border-color:var(--bad);background:rgba(255,0,51,.10);box-shadow:0 0 18px rgba(255,0,51,.18)}
+.opt:disabled{cursor:default}
+.fb{border:1px solid var(--line);border-radius:12px;padding:16px;margin:14px 0;background:rgba(10,12,31,.85);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.verdict{font:700 15px var(--mono);margin:0 0 10px;color:var(--txt)}
+.verdict.ok{color:var(--ok);text-shadow:0 0 7px rgba(0,255,136,.6),0 0 20px rgba(0,255,136,.3)}
+.verdict.bad{color:var(--badL);text-shadow:0 0 7px rgba(255,0,51,.55),0 0 20px rgba(255,0,51,.25)}
+.verdict.mid{color:var(--cyanL)}
+.items{list-style:none;margin:0;padding:0}
+.items li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-top:1px dashed rgba(0,240,255,.15)}
+.items li:first-child{border-top:none}
+.n{flex:0 0 22px;height:22px;border-radius:6px;display:flex;align-items:center;justify-content:center;font:700 12px var(--mono)}
+.n.red{background:rgba(255,0,51,.15);color:var(--badL)}
+.n.green{background:rgba(0,255,136,.15);color:var(--ok)}
+.itemtxt{flex:1;color:hsl(235 18% 78%)}
+.itemtxt b{display:block;color:var(--txt);margin-bottom:2px}
+.lesson{margin:12px 0 0;color:var(--cyanL);font-weight:600}
+.lbl{color:var(--dim);font:600 12px var(--mono);text-transform:uppercase;letter-spacing:.08em;margin:12px 0 6px}
+html[lang="ar"] .lbl{letter-spacing:normal}
+.bank{display:flex;flex-wrap:wrap;gap:8px}
+.wchip{background:rgba(11,13,34,.75);border:1px solid var(--line);color:var(--txt);border-radius:12px;padding:8px 14px;cursor:pointer;font:600 13.5px/1.4 inherit;transition:border-color .25s,background .25s}
+.wchip:hover:not(:disabled){border-color:var(--cyan);box-shadow:0 0 14px rgba(0,229,255,.15)}
+.wchip.sel{background:rgba(0,229,255,.12);border-color:var(--cyan);color:var(--cyanL);box-shadow:0 0 14px rgba(0,229,255,.2)}
+.wline{min-height:52px;border:1px dashed rgba(0,240,255,.25);border-radius:10px;padding:8px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bempty{color:hsl(235 14% 55%);font-style:italic}
+.meter{height:10px;background:rgba(4,3,17,.8);border-radius:5px;overflow:hidden;margin:10px 0 6px;border:1px solid var(--line)}
+.meter i{display:block;height:100%;width:0;background:var(--bad);transition:width .25s,background .25s}
+.meter.mid i{background:var(--cyan)}
+.meter.good i{background:var(--ok)}
+.readout{color:hsl(235 18% 72%);font:600 13px var(--mono)}
+.readout b{color:var(--txt)}
+ul.plain{list-style:none;margin:4px 0;padding:0;color:hsl(235 18% 78%)}
+ul.plain li{padding:5px 0}
+ul.plain li::before{content:"• ";color:var(--cyanL)}
+ul.plain li.okli{color:var(--ok)}
+ul.plain li.badli{color:var(--badL)}
+.rank{font:700 clamp(1.3rem,4.5vw,1.9rem) "Orbitron","Noto Kufi Arabic",sans-serif;color:var(--ok);margin:0 0 6px;text-shadow:0 0 7px rgba(0,255,136,.6),0 0 20px rgba(0,255,136,.3)}
+.rv{display:flex;gap:8px;align-items:flex-start;padding:8px 0;border-top:1px dashed rgba(0,240,255,.15);font-size:14px}
+.rv:first-child{border-top:none}
+.rvmark.ok{color:var(--ok)}.rvmark.bad{color:var(--badL)}
+.rvnum{color:var(--dim);font:700 12px var(--mono);padding-top:2px;min-width:20px}
+.rvles{color:hsl(235 18% 78%);flex:1}
+details{margin:12px 0}
+summary{color:var(--cyanL);font:600 13px var(--mono);cursor:pointer}
+details ul{color:hsl(235 18% 72%);margin:8px 0 0;padding-inline-start:18px}
+footer{color:hsl(235 12% 48%);font-size:12px;text-align:center;margin-top:18px}
+@media (max-width:640px){.card{padding:14px}.opt{font-size:14px}.wchip{padding:6px 11px;font-size:12.5px}.langsw button{padding:4px 10px;font-size:.75rem}.logo-mark{height:22px}.logo-end{height:38px}}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section id="scrStart" class="screen on">
+    <div class="topbar"><img class="logo-mark" src="data:image/png;base64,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" alt="" aria-hidden="true"><span class="badge" data-str="topCase"></span><div class="langsw" role="group" aria-label="Language / اللغة"><button type="button" data-lang="ar">العربية</button><button type="button" data-lang="en">English</button></div></div>
+    <div class="card">
+      <img class="logo-hero" src="data:image/png;base64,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" alt="" aria-hidden="true">
+      <h1 data-str="title"></h1>
+      <div class="sub" data-str="sub"></div>
+      <p class="intro" data-str="intro1"></p>
+      <p class="intro" data-str="intro2"></p>
+      <input id="nameInput" maxlength="20" data-ph="namePh">
+      <div class="rowbtns">
+        <button id="btnStart" class="btn primary" data-str="btnStart"></button>
+        <button id="btnWorkshop" class="btn ghost" data-str="btnWorkshop"></button>
+      </div>
+      <span id="bestChip" class="chip" hidden></span>
+      <details>
+        <summary data-str="howtoTitle"></summary>
+        <ul>
+          <li data-str="howto1"></li>
+          <li data-str="howto2"></li>
+          <li data-str="howto3"></li>
+        </ul>
+      </details>
+    </div>
+  </section>
+
+  <section id="scrGame" class="screen">
+    <div class="topbar"><img class="logo-mark" src="data:image/png;base64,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" alt="" aria-hidden="true"><span class="badge" data-str="topCase"></span><div class="langsw" role="group" aria-label="Language / اللغة"><button type="button" data-lang="ar">العربية</button><button type="button" data-lang="en">English</button></div></div>
+    <div class="hud">
+      <span class="stat"><span data-str="hudRoundL"></span><b id="hudQ">1/12</b></span>
+      <span class="stat"><span data-str="hudScoreL"></span><b id="hudScore">0</b></span>
+      <span class="stat"><span data-str="hudStreakL"></span><b id="hudStreak">—</b></span>
+    </div>
+    <div id="timerWrap" class="timer"><i id="timFill"></i></div>
+    <div id="roundCard" class="card"></div>
+    <div id="fbPanel" class="fb" hidden>
+      <p id="fbVerdict" class="verdict"></p>
+      <ul id="fbItems" class="items"></ul>
+      <p id="fbLesson" class="lesson"></p>
+      <button id="btnNext" class="btn primary wide" hidden></button>
+    </div>
+  </section>
+
+  <section id="scrWorkshop" class="screen">
+    <div class="topbar">
+      <img class="logo-mark" src="data:image/png;base64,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" alt="" aria-hidden="true"><span class="badge" data-str="topCase"></span>
+      <button id="btnBack" class="btn small" data-str="sbBack"></button>
+    <div class="langsw" role="group" aria-label="Language / اللغة"><button type="button" data-lang="ar">العربية</button><button type="button" data-lang="en">English</button></div></div>
+    <div class="card">
+      <h2 data-str="wkTitle"></h2>
+      <p class="note" data-str="wkNote"></p>
+      <div class="lbl" data-str="wkBankL"></div>
+      <div id="wkBank" class="bank"></div>
+      <div class="meter" id="wkMeter"><i id="wkFill"></i></div>
+      <div class="readout"><span data-str="wkScoreL"></span>: <b id="wkScore">0</b></div>
+      <p id="wkVerdict" class="verdict" style="margin-top:10px"></p>
+      <div class="lbl" data-str="wkListL"></div>
+      <ul id="wkList" class="plain"></ul>
+      <button id="btnWkClear" class="btn small" data-str="wkClear" style="margin-top:10px"></button>
+    </div>
+  </section>
+
+  <section id="scrEnd" class="screen">
+    <div class="topbar"><img class="logo-mark" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACMAAAAsCAYAAADvjwGMAAANhElEQVR42q2Ye5RdVX3HP7+9z+M+586EkEwgBFIgBhIwQRYsH5CARAQrUPBCVUCL1GdKH0YeVZlMRatou4gGK6JCl1JdExUUXK5ahADSlmYpgRKyQBJMIGQyJJm5M/d17jl7//rHvRkSBEJdnr/ueex9P/v3+P72/sFrXENDahgZsQACvG/o/rPOWXXvjy759L0fWnvbI4Oy/8fVEVutjlhUhT/weuWBqsLF6wzrLnYAK2988K1P72x+qlZvv0tNFGAgsn5XX2TvH6zEP7zsvKW/PGPpwMT0+GVDQXXWIl3XG/8HwqgsG1pvHxg+IwO4+tZfH/ebWflVk78ZvaIyUIKww/iGUV/rLxE5NQVnkdBQ9O2dpXz480OK8Q9uu37Zr0Sk9RLX/cFy1vvh4WH/umGq1RG7byX/+uMnD/nhQ9tWjWd6VfMNgwW/bRcDldCZfGBrm/aQxSHWOW1FkU8DS2UqsUGYQ4wjG8j9dlY+vPvYgtz19WtOf6iT7mMYMtWR1TJSxYuIviLM0JCa4WEURLer5q/8h199pL63+Xd1Gx9hGzWYV3ayt2XLxRDJWerPTGAQQMkCi4oQZJkq4lQxWZwzkY3I+YRcbDb0FezI4jmluz638i3PvGSaIVMdWSQj1eoBYAIQCFxy7b2XbnVyXcOHx5vGJM3IuGInNW7JLJHtk8yakcMUA/Y8MspUf5Gok4F2gXJJSqMQU2gmJHHog8x5j1oXF6XsIIl9azbuvjmF3MjFZ82/+92nHTmu03E/Yo/fVNXhYVG5bPi+Zdsn3XVJwtmdtIP61Fn1xlkr1nu0EkMrIw4NBIZ0vE0rFxE4jwLeGsI0ox1H5JIOnTAgcB4EnIi3mdNWLralzJAWcxR9MjpX/H8eNlC846ZPnLBe+vv3TlvmtI/95Kmx/kMXBLXdGWJMFgYm306oF3KUkwR36hxkywSDh+Yx5ZAX1z9PJx9hXdfozhriJEVUURGSOOy+E/AiWOdJQ6th6nwjFxF31EaDfQShZXazNTZ4dP86bbRu/+Zf/fVjgfPaLtRqTlJvEG/CzGG9p9hMsN5jNu+Bekqj0YHQIiIkUUiUZiiQhpY4SVERFGjHIXGSoQYy23VhO44kTFu2v97Ce9V0oM+nzjFaz2ZN5qNPzK9ln/ivX//i2wECSRxYS+bz7U4vwYXYZaiA7GyAgXYdUBArFJttRBXxSi4RVARvBOOVUqP7DiCSrPeshfHd+ApAeGrcNhLHn8wt6WULZ6QrLloY3bllZGEAIF4xvQlU9mW79uJbQaV723tWL8aEqaPYTEC71pkq5SnVWzQLEXHH4XuWybdT6sWISrNDvRDT2dNg5qEVrjnnGN67dJYUC1Hwpcdu4s4nf2YCAcLMIc5Pg3gjdMKQKHP4uWVkIqGYt0hsaT43Rb6VTsMDmP3cmm+nGK+IQmg81nnKSUanlaKJ4z1vmcffXng8cw7JA3Dzxlv5t6fu5JjikTZARJr5mFAcYTMBBGcNrVxI0Fbc/AqytUZhZg5TDmlunyILA4LM0c5FZNaQa6d0Qot1jlySogitXIgGhlzLUdtdZ8GRA1z93hN5yxsHAUUVfrLlFr7/1Hfpi2eQaUpgEFNstDBZhjcGgCDzlBu9AH78RaSdMVlrI9YgRvAiaM+D0vOmN9L90bu3Vki8Uqt3uOjMo7n20iUU8wGpywhtwD3P3s7dW2+jHM9kUj2ABBihkYuJWx410suADo18TCnp4BbNRH5XY8YhOUwpZPfDL1Cut6YV2GjXFZWp1nQ2RUBS75DLBVz/0VO44PSjAEhdSmhDHtpxN3dtuZVyNICrexShnCtpIKqSa6fYrKsNNvMYr8RJinEeeaEOjZS288iE7S5euhZpxyFZYKmkTZTu804pR21vkwWHV7jxIyfzxrl9OK+AJ7QhG0Z/yXc3f5lCUMar4kHFGDpZuj0wIhBYNOtmkgsMUSujkDlUBHlmHFUwCwYwgdmvvgu5doqarCefQmCEZLTGiiVzuPHDJ9Nfjrsg4rFi2bDrPr696QYim8MAmSrOCyYQEp/uDXbsqTfcrJhKaPEKmTUHFHSNDJp6bDHERmY6JkSVThySGUNBOjRLedqjk5x32lH804feRGAF5xURjxHLhtFf8u1NnyMwEUYsqh6v4BREoJ42J83alWfoKbMKTOyuEyQppSRDjdAJuxUZD2IMreemaDw7iYhMi5rNHHHWFbbWeJOV5y9kzYdPJrCC15dA/mf0Xr71xIEgIpB5wXmwYuiP+upGjnp05u3XvpW/ueQESYsxOxVcYGn2FXBGEAWfeUoLBqgsPgRVpVmI6UQhpueuxlTC8AVv4JPvWYTXbtpCF2Tji7/iO5s+T2gjDAZVPy2niQOviDqlHJa22ieXjv5FnJfBj73tLD1ryWyp72nxzO/GIcko2V4Ki+AaKcnuFr7taOdjDIo3wp7UM3TJYj7wrjfgvGKMoLhpkFsev57AhF2LsJ9QCownwkRHJBKrxVzpn+2br3jbqf+x86Gl83Jz/alHHGfOOWUuC+fP4KkXG2zbNYWcehhWhL4ZMdGsAq0ddYI0w2aOZKrN6ktO4APnLMB5xRpBtQuyZeIJbn7sOkQMVgKUA3edIjDWNNpWkUiCieWHnf55u/TSU+Yk0vnTX2y9jwX9R8hRlfnMHyxx4ZvnUSlGPDZWZ+KFKSqFEDFCMtai5ZSpRsrQB0/isnceOw3ieyC/m9zMVzdejdOM0IS/B2IAr7CjIaqhlYLJPbn2zC/eZCpBZYNJJRMTmrWP3cATux/uVtxAufKdx/Lj6olUj5vN2JN7GN2wC2OELMkYvuIk3n/2sTh3IMhzU79l7cbrSLIWoQnx+vv7cBFoO+g48TYyBGI3iog3X3/HVzYFEmwLohCvgf/WE8NsmdiEEUvHZcydU+YLHzuFW649ncXHzmCi3mH1FSdx2T4QK3j10yBrHl1FPa0R2dwrguwL3smOIfMqAZYZuYGHu3Ek0o5M+KCNRBMX+cw7vrbxWrbWNhPZgMw7vFfevHg2t316Od8bOpP3rjgGr/uDGMaaO/jaxmupp5PENo9X96rHEa8wkYiKwZo22ZtmLnxwn/voz1V+ZDEy2cmMJ6bj6ty88Tp21LcQGAvi8V6JQ8vJC2fiVTEiaA+k3qnxL49/monkRXKvAaK9LKqnQiPFhzmjsYl/fdWbrtqKIgbgjKPOfTBoM5oZa2qJ97kgRyOrcdOjq3h+agtGukAKeL8PRBExNLMpbn7sOp6vb6EQlHDqDnpQG0+EzCtRGMmcwuzviIguW7/MmmX3LwuuPO6CqXJYuiPIB+xuic+8J7Z5pjoT3PToKrZPbukpp+vpSFcvvDpuefx6nh7fSDHoOyiIka7Q7W2J2gAjLSZPmn3yXQDrl693Zvny5R7g8OIR3wwT7dRS7EQiKjhim6eRTrDm0U9OA3l1PasI39v8Ff539yPdrYBmrwmigAXGWobEqY8KoZSi8h0fX3L5WHWkakVEzbAM++pI1d684otPF21pJCyGsrMh3ml35ZHN08gm+OrGa9hR344RixHDD55aw/rn76Ic9R8UBMAK1FMYa4qaAAk6tn1y5cQvA3J89XidDuAeuhxdnntDmJpk0iFjTaOBQKaOnC0w1Rlj7cZrmOxMsP65u/j3bd+nHA28arC+Ujq/0DCkHhcXIzNgB9Z+dtmnnq2OVM2wdJsCLx38R6p23cXr3IU/vezze2zt77OpNDtuhg8KoeK0W1kT12ZGbpB6OtEVOcwB9ebVQEKBXS3h2ZrxQSyS8/G2r7x1aPGSbyxp6WrVfeftacuMVEc8Q0PmgnkrvhC1g6d9JMGzk+K8dj9y6olsjolkrJvSrxPECjQyeG7KIAYfBqEckT/840vmLGlUF1Vl/4O/eUmiRauLnpTLl1zeOKI0+Jd5E+qUE322ZlSkd4JSTyBh748ODtJdBGydtGSeLCqHwQCVW29/19qf7/PEa3aulg0tCx4YfiD7859e8Zld4Z7PNSeS9LAi4ZF9nsz//9tiz9QMe9uSRUUT9Gt5w0/P+8fTZd38lCoeOXBF5uUTPLD6AVcdqdp1599+Q6VTuiNficKdDUmfrxvs6+jWaa8Qsg+khQtzEsQ+fm7ZnNMuEpnfHto0pC8HeY2eHsJqRFerOfvO6k+SXHJuu5amgwXCeX2+J3i/P3hfjDgPWycNe1uSRQUTxESjiwqLzlzzjhs2v5J7XtUyPUQdYggRcRfNW1GNk+hnPQtlz4wbzXy3waQvAwkEWpmwedx2QUomiMltOyG34J0HA3l1y0y3XofM8PCwV1Vz0T2Xf33cTn6kNdkhtuqOLKsdiF/aNhngxZawfcr4zHuNK5EtZPlHTswfd/GXVgxvPxjIQWG6XVgVEUFAL7rngx/fne65MTNazBqZO7SAHF7yxinsqBvd2xZnQoJcHFPU/HdWzvvgVWcvObvxekBeF8z+McQw/oq7P7p4h999UxKkb2+3MiLvvIImHpsvR4Sp3TEYzV51x7nf+IECQzo0rbB/HJiXqbTF8Gc/u/TKvZ3a1am4YxWI1DYrceWOtx9yyvUrT105ygj2ldL3j3oN6ZDZt4g1/72m7/y73//Zd9/zvu9f8/Bnlu4P/YfM/X+1I+y3Y9vhhQAAAABJRU5ErkJggg==" alt="" aria-hidden="true"><span class="badge" data-str="topCase"></span><div class="langsw" role="group" aria-label="Language / اللغة"><button type="button" data-lang="ar">العربية</button><button type="button" data-lang="en">English</button></div></div>
+    <div class="card">
+      <img class="logo-end" src="data:image/png;base64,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" alt="" aria-hidden="true">
+      <h2 data-str="endTitle"></h2>
+      <div id="endRank" class="rank"></div>
+      <p id="endLead" class="intro"></p>
+      <div class="hud">
+        <span class="stat"><span data-str="endScoreL"></span><b id="endScore">0</b></span>
+        <span class="stat"><span data-str="endCorrectL"></span><b id="endCorrect">0/12</b></span>
+      </div>
+      <h3 data-str="reviewTitle"></h3>
+      <div id="rvList"></div>
+      <div class="rowbtns" style="margin-top:14px">
+        <button id="btnReplay" class="btn primary" data-str="replay"></button>
+        <button id="btnEndWorkshop" class="btn ghost" data-str="endWorkshop"></button>
+      </div>
+    </div>
+  </section>
+
+  <footer data-str="footer"></footer>
+</div>
+<script>
+window.PW_L10N = {
+  ar: (function () {
+  var __C = {};
+/* ===== Secure by Design — Arabic strings + rounds ===== */
+__C.STR = {
+  docTitle: 'التصميم الآمن — تدريب الأمن السيبراني',
+  topCase: 'القضية 02 — التصميم الآمن',
+  title: '🏗️ التصميم الآمن',
+  sub: 'Secure by Design — تدريب الأمن السيبراني',
+  intro1: '12 جولة: قرارات تصميم حقيقية لبوابة خدمات جديدة — من غرفة المتطلبات إلى يوم الإطلاق.',
+  intro2: 'بعد كل قرار يظهر التحليل: لماذا هذا الخيار آمن بالتصميم، وما الذي ينهار عند الترقيع المتأخر.',
+  namePh: 'اسم مهندس الأمن…',
+  btnStart: 'ابدأ التحقيق',
+  btnWorkshop: '🏗️ ورشة التصميم الحر — جرّب أي مزيج',
+  howtoTitle: 'طريقة اللعب',
+  howto1: '12 جولة: سيناريوهات اجتماعات، أسئلة صح/خطأ (True/False)، وجولتا تصميم تفاعليتان.',
+  howto2: '45 ثانية للجولة العادية، و90-120 ثانية لجولتي التصميم.',
+  howto3: 'في جولات التصميم: اختر قرارات من القائمة حتى يبلغ مؤشر الأمان (Security Index) الهدف.',
+  hudRoundL: 'الجولة', hudScoreL: 'النقاط', hudStreakL: 'السلسلة',
+  tfTrue: 'صح ✓', tfFalse: 'خطأ ✖',
+  vOk: '✔ إجابة صحيحة!', vBad: '✖ ليست الإجابة الأفضل — الصحيحة مظللة',
+  vTime: '⏱ انتهى الوقت — القرار الأمني يُتخذ مبكرًا لا متأخرًا',
+  vBoss: '🏆 التصميم اعتُمد بإمضاء ممتاز!',
+  btnNext: 'الجولة التالية', btnFinish: 'اختم القضية',
+  r1: 'مهندس تصميم آمن أسطوري', r2: 'مصمم آمن معتمد', r3: 'مساعد معماري متدرّب', r4: 'يحتاج مراجعة تصميم إضافية',
+  endTitle: 'أُغلقت القضية!', endLead: 'أحسنت يا {n}. الحكم النهائي:', anonName: 'المحقق',
+  endScoreL: 'النقاط', endCorrectL: 'القرارات الصحيحة', reviewTitle: 'مراجعة القضية — دروس الجولات',
+  replay: 'أعد التحقيق', endWorkshop: '🏗️ افتح ورشة التصميم',
+  best: 'الأفضل',
+  /* builder */
+  bBank: 'قائمة قرارات التصميم — انقر لإضافة قرار', bSel: 'قراراتك (انقر قرارًا لإزالته)',
+  bSubmit: 'اعتمد التصميم', bScore: 'مؤشر الأمان (Security Index)', ptsUnit: 'نقطة',
+  bEmpty: '— لا قرارات بعد —', bNeed: 'الهدف',
+  bTotal: 'الحصيلة', bNeedPicks: 'الحد الأدنى من القرارات:',
+  bPicksHead: 'قرارات ناقصة', bDirtyHead: 'قرارات معيبة',
+  bDirty: 'أدخلت قرارًا معيبًا في التصميم — قرار واحد هش يفتح ثغرة تنهار عندها الطبقات كلها مهما بلغ المؤشر.',
+  bTipHead: '💡 تذكير',
+  /* workshop */
+  wkTitle: '🏗️ ورشة التصميم الحر',
+  wkNote: 'جرّب أي مزيج من قرارات التصميم وشاهد أثره الحيّ على المؤشر — بلا مؤقت وبلا نقاط: مختبر فهم فقط.',
+  wkBankL: 'قرارات التصميم — انقر للتجربة', wkClear: '🗑️ ابدأ من جديد',
+  wkScoreL: 'مؤشر الأمان التصميمي (Security Index)', wkListL: 'أثر اختياراتك',
+  wkEmpty: 'لم تختر بعد — انقر قرارًا لترى أثره فورًا.',
+  wkBad: 'تصميم هش: قرار معيب واحد يفتح ثغرة',
+  wkHigh: 'تصميم آمن متين 💪', wkMid: 'أساس جيد — أضف مزيدًا من القرارات',
+  wkLow: 'بداية فقط: التصميم ما زال مكشوفًا', wkNone: 'ابدأ باختيار قرار',
+  sbBack: '← عودة',
+  footer: 'أداة توعوية من نيسا — الهيئة الوطنية لأمن وسلامة المعلومات (NISSA) · مستوحاة من مبادئ Secure by Design (إرشادات CISA و NIST SSDF)'
+};
+
+__C.ROUNDS = [
+  { id: 'sc-kickoff', level: 1, type: 'choice', time: 45,
+    prompt: 'أول اجتماع لتطوير «بوابة الخدمات» الجديدة في الشركة. مدير المشروع يسألك: متى نبدأ الاهتمام بالأمن؟',
+    options: [
+      { correct: false, text: 'قبل الإطلاق بأسبوع: اختبار اختراق (Penetration Test) سريع يحسم الأمر' },
+      { correct: true,  text: 'من متطلبات المشروع نفسها: نمذجة التهديدات (Threat Modeling) قبل كتابة أول سطر' },
+      { correct: false, text: 'بعد الإطلاق: ننتظر ملاحظات المستخدمين وبلاغاتهم' }
+    ],
+    fb: { items: [
+      { ok: 1, head: 'الأمن متطلب تصميم لا مرحلة لاحقة', text: 'التصميم الآمن يبدأ في غرفة المتطلبات: ما البيانات الحساسة؟ من يصل إليها؟ ما أسوأ سيناريو؟' },
+      { ok: 0, head: 'تكلفة الإصلاح تتضاعف كل مرحلة', text: 'الثغرة نفسها: إصلاحها في المتطلبات يكلف 1، في التطوير 10، وبعد الإطلاق 100 — هذا قانون معروف في هندسة البرمجيات.' },
+      { ok: 0, head: 'اختبار الاختراق يتحقق ولا يبني', text: 'اختبار ما قبل الإطلاق يجد الثغرات بعد أن تكون مغروسة في الأساس — علاج متأخر لا تصميم آمن.' }
+    ] },
+    lesson: 'الأمن يبدأ من غرفة المتطلبات — لا من أسبوع الإطلاق.' },
+
+  { id: 'tf-bolton', level: 1, type: 'tf', time: 45,
+    prompt: 'صح أم خطأ؟',
+    statement: '«نضيف الأمان قبل الإطلاق مباشرةً: الفريق يكون عندها فاهمًا النظام كاملًا، فالتكلفة أقل والنتيجة أفضل.»',
+    answer: false,
+    fb: { items: [
+      { ok: 1, head: 'هذا هو «الأمن المُلصق» (Bolt-on Security) — عكس التصميم الآمن (Secure by Design)', text: 'القرارات الخاطئة في الأذونات وتخزين البيانات والثقة تكون مغروسة في الأساس، وفهم متأخر لا يقتلعها.' },
+      { ok: 0, head: 'الترقيع تحت ضغط الموعد', text: 'تعديلات اللحظة الأخيرة تُكتب بعجلة على شيفرة مجمّدة، فتولّد أخطاء جديدة وثغرات غير مقصودة.' },
+      { ok: 0, head: 'تكلفة أعلى لا أقل', text: 'ما كان سطرًا في وثيقة المتطلبات يصبح إعادة هيكلة كاملة بعد شهرين من التطوير.' }
+    ] },
+    lesson: 'الأمن الملصق في آخر لحظة يكلف أكثر ويعمل أقل.' },
+
+  { id: 'sc-leastpriv', level: 1, type: 'choice', time: 45,
+    prompt: 'بوابة الموارد البشرية الجديدة توشك على التشغيل. فريق الدعم يقترح: «نفتح كل حساب بصلاحيات كاملة منذ البداية كي لا نتعطل بطلبات الترقية». ما البديل الآمن؟',
+    options: [
+      { correct: false, text: 'موافق — الصلاحيات الكاملة للجميع من اليوم الأول' },
+      { correct: true,  text: 'الحد الأدنى من الصلاحيات (Least Privilege) لكل دور، والترقية عند الحاجة عبر طلب موثق' },
+      { correct: false, text: 'حساب مدير واحد يشاركه أعضاء الفريق لتسريع العمل' }
+    ],
+    fb: { items: [
+      { ok: 1, head: 'مبدأ أقل صلاحية (Least Privilege)', text: 'حساب مخترق بصلاحيات محدودة = ضرر محدود؛ حساب مخترق بصلاحيات كاملة = كارثة كاملة.' },
+      { ok: 0, head: 'الحساب المشترك يلغي المساءلة', text: 'لا يوجد سجل يقول «من» فعل «ماذا» — وفي التحقيق الجنائي هذا فرار تام من المسؤولية.' },
+      { ok: 0, head: 'الترقية الموثقة تعطي السرعة نفسها', text: 'طلب دقيقة واحدة يوسّع الصلاحيات عند الحاجة — دون أن تبقى الأبواب مفتوحة على مصراعيها للأبد.' }
+    ] },
+    lesson: 'افتح بأقل صلاحية — ووسّع بالطلب الموثق، لا بالافتراض.' },
+
+  { id: 'sc-defaults', level: 1, type: 'choice', time: 45,
+    prompt: 'قبل تسليم وحدة التقارير الجديدة وجدت أن واجهة الإدارة والتشخيص مفعّلة افتراضيًا «لتسهيل التجربة». ما القرار الآمن؟',
+    options: [
+      { correct: false, text: 'إبقاؤها مفعّلة — لا يعرف الرابط إلا فريقنا' },
+      { correct: true,  text: 'تعطيلها افتراضيًا، وتفعيلها بتكوين صريح وموثق عند الحاجة فقط' },
+      { correct: false, text: 'حجب الرابط عن محركات البحث وربطه باسم غامض' }
+    ],
+    fb: { items: [
+      { ok: 1, head: 'الافتراضيات الآمنة (Secure Defaults)', text: 'المنتج يجب أن يكون آمنًا لحظة تشغيله الأولى — لا أن يتطلب من المستخدم «يتذكر أن يقفل الباب».' },
+      { ok: 0, head: 'الناس لا يغيرون الافتراضي', text: 'أغلب المستخدمين يشتغلون كما شُحن النظام: ما يكون مفتوحًا يبقى مفتوحًا، وما يكون مغلقًا يبقى مغلقًا.' },
+      { ok: 0, head: 'الحجب عن محركات البحث أمانٌ بالتخفي', text: 'الماسحات الآلية تجرب المسارات الشائعة (/admin وغيرها) بلا أي محرك بحث — والغموض يسقط عند أول فحص.' }
+    ] },
+    lesson: 'الافتراضي الآمن: لا يُفتح إلا ما يجب أن يكون مفتوحًا.' },
+
+  { id: 'sc-validate', level: 2, type: 'choice', time: 45,
+    prompt: 'نموذج البحث في البوابة يقبل أي مدخل. قال المطور: «ننقّي المدخلات في المتصفح داخل الواجهة، وهذا يكفي». ما التقييم الصحيح؟',
+    options: [
+      { correct: false, text: 'صحيح — التنقية في الواجهة تحمينا والمستخدم لا يرى سوى صفحته' },
+      { correct: true,  text: 'التحقق يجب أن يكون في الخادم (Server-side Validation) بقوائم سماح (Allow-list) لكل حقل — والواجهة تحسين تجربة لا أكثر' },
+      { correct: false, text: 'مستخدمونا داخليون وموثوقون — لا حاجة لأي تحقق' }
+    ],
+    fb: { items: [
+      { ok: 1, head: 'الخادم خط الدفاع الأخير', text: 'أي مهاجم يستطيع إرسال طلب مباشر إلى الخادم متجاوزًا صفحتك تمامًا: الواجهة زينة، والحماية الحقيقية خلفها.' },
+      { ok: 0, head: 'قوائم السماح أدق من قوائم المنع', text: 'اسمح بالمعروف فقط (أرقام؟ تواريخ؟ قيم محددة؟) — بدل مطاردة كل صيغ الهجوم واحدة واحدة.' },
+      { ok: 0, head: 'الثقة بالداخل ليست ضابطًا', text: 'الحساب الداخلي المخترق هو أشيع بوابة اختراق — «موثوق» ليس تحققًا.' }
+    ] },
+    lesson: 'تحقق دائمًا في الخادم بقائمة سماح — الواجهة تجربة، لا حماية.' },
+
+  { id: 'tf-obscurity', level: 2, type: 'tf', time: 45,
+    prompt: 'صح أم خطأ؟',
+    statement: '«إخفاء صفحة الإدارة عن محركات البحث وربطها برابط غامض يغني عن حمايتها بكلمة مرور قوية ومصادقة ثنائية (Two-Factor Authentication).»',
+    answer: false,
+    fb: { items: [
+      { ok: 1, head: 'الأمان بالتخفي (Security through Obscurity) وهم', text: 'أدوات المسح الآلي تجرب آلاف المسارات الشائعة على كل عنوان إنترنت تلقائيًا — دون أي محرك بحث.' },
+      { ok: 0, head: 'الحماية الحقيقية', text: 'مصادقة قوية + تحكم بالوصول + سجلات مراقبة: هذه توقف المهاجم فعليًا بعد وصوله إلى الباب.' },
+      { ok: 0, head: 'الغموض طبقة إضافية فقط', text: 'يُستخدم لإضافة عمق — لكن وحده لا يساوي شيئًا أمام ماسح آلي يعمل ليل نهار.' }
+    ] },
+    lesson: 'الغموض ليس تحكمًا بالوصول: اخفِ التفاصيل، لكن أمّن الباب فعلًا.' },
+
+  { id: 'sc-secrets', level: 2, type: 'choice', time: 45,
+    prompt: 'وجدت في مستودع الشيفرة كلمة مرور قاعدة البيانات مكتوبة داخل الملف «مؤقتًا حتى نضبط النظام». ما الخطوة الصحيحة؟',
+    options: [
+      { correct: false, text: 'نتركها — المستودع داخلي والفريق فقط يصل إليه' },
+      { correct: true,  text: 'إزالتها فورًا، تدويرها لأنها انكشفت، ونقلها إلى خزنة أسرار (Secrets Vault) أو متغيرات بيئة (Environment Variables) محمية' },
+      { correct: false, text: 'ننقلها إلى ملف مشترك على الشبكة يصل إليه الفريق عند الحاجة' }
+    ],
+    fb: { items: [
+      { ok: 1, head: 'كل سر داخل الشيفرة = سر منكور', text: 'ينتشر في النسخ الاحتياطية والتقارير وسجلات النشر وذاكرة الخوادم — وحذفه من الملف لا يمحو ما نسخته الأنظمة.' },
+      { ok: 0, head: 'التدوير واجب حتى لو «داخلي»', text: 'التسريب يحدث من الداخل أيضًا: زميل سابق، جهاز مسروق، مستودع نُسخ للخارج — كلمة انكشفت تُعدّ محترقة.' },
+      { ok: 0, head: 'الملف المشترك مجرد انتقال للخطر', text: 'الأسرار تعيش في خزنة مركزية بصلاحيات وصول محددة وتدوير دوري — لا في شيفرة ولا في مجلد مشترك.' }
+    ] },
+    lesson: 'الأسرار تعيش في الخزنة لا الشيفرة — وتُدوَّر فور أي انكشاف.' },
+
+  { id: 'build-portal', level: 2, type: 'build', time: 90,
+    prompt: 'اجتماع التصميم الكبير: اعتمد قائمة قرارات «بوابة الخدمات» بحيث يبلغ مؤشر الأمان (Security Index) 55 نقطة على الأقل — دون أي قرار معيب.',
+    goal: 'الهدف: مؤشر الأمان (Security Index) ≥ 55 • 6 قرارات على الأقل • صفر قرارات معيبة.',
+    minPicks: 6, target: 55, boss: false,
+    tip: 'كل قرار أمني يُتخذ مبكرًا يكلف ساعات في التصميم؛ نفس القرار بعد الإطلاق يكلف أسابيع ترقيعًا وحماية.',
+    bank: [
+      { t: 'مصادقة ثنائية (2FA) من اليوم الأول', kind: 'good', pts: 12, why: 'أقوى ضابط واحد ضد سرقة كلمات المرور — تصميمها منذ البداية أرخص عشر مرات من إضافتها لاحقًا.' },
+      { t: 'تحقق من المدخلات في الخادم (Input Validation) بقوائم سماح', kind: 'good', pts: 12, why: 'خط الدفاع الأخير ضد الحقن (Injection) وطلبات المجهول — الواجهة لا تُحسب حماية.' },
+      { t: 'أقل صلاحية (Least Privilege) لكل دور وظيفي', kind: 'good', pts: 10, why: 'حساب مخترق محدود الصلاحيات يعني ضررًا محدودًا — مبدأ التقليل من سطح الهجوم.' },
+      { t: 'سجلات تدقيق (Audit Logs) بلا أسرار', kind: 'good', pts: 8, why: 'من فعل ماذا ومن أين — أساس أي تحقيق، وتنبّه آلي للسلوك الشاذ.' },
+      { t: 'تحديث تلقائي للاعتماديات (Dependencies) ضمن البناء', kind: 'good', pts: 8, why: 'المكتبات المعرّضة لثغرات معروفة تُستغل خلال أيام من نشر التحذير.' },
+      { t: 'فصل الشبكة الداخلية عن العامة (Segmentation)', kind: 'good', pts: 8, why: 'طبقة دفاع إضافية: اختراق جزء لا يعني الوصول إلى كل شيء.' },
+      { t: 'نسخ احتياطية مشفرة ومختبرة (Encrypted Backups)', kind: 'good', pts: 6, why: 'الاسترجاع بعد الكوارث جزء من الأمان — نسخة غير مشفرة هدفٌ جديد.' },
+      { t: 'تكوين افتراضي آمن مغلق (Secure Defaults)', kind: 'good', pts: 6, why: 'ما يعمل ويظهر هو المطلوب فقط: أقل وظائف، أقل أبواب.' },
+      { t: 'كلمة المرور داخل ملف الشيفرة (Hardcoded) «مؤقتًا»', kind: 'bad', pts: 0, why: 'سر منكور ينتشر في كل نسخة وسجل — أول ما يبحث عنه المهاجم في المستودعات المسربة.' },
+      { t: 'واجهة إدارة (Admin Interface) مفعّلة افتراضيًا «للراحة»', kind: 'bad', pts: 0, why: 'بوابة إدارة مكشوفة افتراضيًا: الماسحات الآلية تجرب مسارها تلقائيًا.' },
+      { t: 'حساب admin مشترك للفريق', kind: 'bad', pts: 0, why: 'بلا مساءلة ولا تتبع — ولا يمكن تعطيله عند مغادرة أي فرد.' },
+      { t: 'تأجيل الأمان إلى «ما بعد الاستقرار»', kind: 'bad', pts: 0, why: '«لاحقًا» في الأمان تعني عادةً أبدًا — وهذه ليست فلسفة التصميم الآمن.' }
+    ],
+    lesson: 'بوابة آمنة = مجموع قرارات صغيرة اتُّخذت مبكرًا وبتكلفة زهيدة.' },
+
+  { id: 'sc-dependency', level: 2, type: 'choice', time: 45,
+    prompt: 'مكتبة خارجية يعتمد عليها نظام المدفوعات صدر لها تحديث أمني عاجل. زميلك يقول: «هي شغالة عندنا تمامًا — لا تلمس ما لا يتعطل». ما رأيك؟',
+    options: [
+      { correct: false, text: 'نطلق كما هو — ما لا يتعطل لا يُصلح' },
+      { correct: true,  text: 'تحديث فوري، مع فحص دوري لثغرات الاعتماديات (CVEs) ضمن خط البناء (Pipeline)' },
+      { correct: false, text: 'ننتظر حتى نسمع عن مشكلة فعلية لدى غيرنا ثم نقرر' }
+    ],
+    fb: { items: [
+      { ok: 1, head: 'الثغرات المعروفة تُستغل آليًا', text: 'بعد نشر تحذير CVE، أدوات الاستغلال تصبح جاهزة خلال أيام — «شغالة تمامًا» لا تعني «غير مستغلة».' },
+      { ok: 0, head: 'أمان دورة التطوير نفسها', text: 'الفحص الآلي ضمن خط البناء (pipeline) يمنع دخول اعتمادية مهشوشة من الأصل — هذا تصميم آمن للعملية.' },
+      { ok: 0, head: 'انتظار «مشكلة الغير» مقامرة', text: 'قد تكون أنت أول المشاكل الفعلية — والاكتشاف عندها يكون بفاتورة حقيقية.' }
+    ] },
+    lesson: 'اعتماديات محدّثة تلقائيًا = أمن مصموم في دورة التطوير نفسها.' },
+
+  { id: 'sc-failsecure', level: 3, type: 'choice', time: 45,
+    prompt: 'أثناء اختبار داخلي انهار خادم المصادقة الثنائية لحظيًا. كيف ينبغي أن يتصرف نظام الدخول وفق التصميم الآمن؟',
+    options: [
+      { correct: false, text: 'يسمح مؤقتًا بكلمة المرور وحدها حتى يعود الخادم — جودة الخدمة أولًا' },
+      { correct: true,  text: 'يرفض الدخول بأمان ويعرض رسالة واضحة ويطلق تنبيهًا فوريًا للفريق' },
+      { correct: false, text: 'يوقف البوابة كلها إلى أجل غير مسمى بلا تنبيه' }
+    ],
+    fb: { items: [
+      { ok: 1, head: 'الفشل الآمن (Fail-Secure)', text: 'عند الشك أغلق الباب ولا تفتحه أوسع: رفضٌ مضبوط بتحكم أفضل من فتحٍ على المكشوف.' },
+      { ok: 0, head: 'الفتح عند الأعطال هدية للمهاجم', text: 'من يستطيع إسقاط خادم المصادقة عمدًا يعود بالبوابة إلى حماية كلمة المرور وحدها — باب خلفي مصمّم بيدنا.' },
+      { ok: 0, head: 'التوقف الأعمى ليس الحل', text: 'الرفض الجزئي الواضح مع تنبيه فوري يوازن بين الإتاحة والأمان — والتشغيل بلا إنذار استسلام.' }
+    ] },
+    lesson: 'عند الفشل: أغلق بأمان ونبّه — لا تفتح على المكشوف.' },
+
+  { id: 'sc-logging', level: 3, type: 'choice', time: 45,
+    prompt: 'طلب مراجع الحسابات توثيق كل عمليات الدخول في البوابة. أي تصميم يفي بالطلب دون أن يخون الأمان؟',
+    options: [
+      { correct: false, text: 'بلا سجلات — حماية لخصوصية الموظفين وبياناتهم' },
+      { correct: false, text: 'سجل شامل لكل شيء حتى كلمات المرور المدخلة «لتسهيل التشخيص»' },
+      { correct: true,  text: 'سجلات أحداث بلا أسرار: من، متى، من أين — مع تنبيهات آلية للسلوك الشاذ' }
+    ],
+    fb: { items: [
+      { ok: 1, head: 'سجّل الأحداث لا الأسرار', text: 'الهوية والزمن والعنوان ومحاولات الفشل — هذه عين التحقيق، وبلا أسرار قابلة للسرقة.' },
+      { ok: 0, head: 'تسجيل كلمات المرور كارثة مصمّمة', text: 'كل ملف سجل يصبح خزينة أسرار جديدة تُسرق مرة واحدة — لا يفعلها أي تصميم سليم.' },
+      { ok: 0, head: 'بلا سجلات = بلا تحقيق', text: 'المراقبة جزء من التصميم الآمن: تقصّر زمن الاكتشاف من شهور إلى دقائق.' }
+    ] },
+    lesson: 'سجّل الأحداث لا الأسرار — واربطها بتنبيهات فورية.' },
+
+  { id: 'build-boss', level: 3, type: 'build', time: 120,
+    prompt: 'الإطلاق النهائي: راجع قائمة قرارات «بوابة الخدمات» لتبلغ مؤشر الأمان (Security Index) 70 نقطة على الأقل — بجولة اعتماد أخيرة أمام لجنة الأمن.',
+    goal: 'الهدف: مؤشر الأمان (Security Index) ≥ 70 • 7 قرارات على الأقل • صفر قرارات معيبة.',
+    minPicks: 7, target: 70, boss: true,
+    tip: 'نمذجة تهديدات لساعة واحدة على السبورة توفر شهورًا من الترقيع بعد الإطلاق — ابدأ بها دائمًا.',
+    bank: [
+      { t: 'مصادقة ثنائية (2FA) إلزامية لكل الحسابات', kind: 'good', pts: 12, why: 'الضابط الأول ضد سرقة بيانات الدخول — ويُبنى من اليوم الأول لا يُلصق بعده.' },
+      { t: 'تحقق من المدخلات في الخادم (Input Validation) بقوائم سماح', kind: 'good', pts: 12, why: 'حماية من الحقن والطلبات المجهولة على خط الدفاع الأخير.' },
+      { t: 'نمذجة تهديدات (Threat Modeling) في مرحلة التصميم', kind: 'good', pts: 10, why: 'جرّد التهديدات (STRIDE) قبل بنائها: انتحال (Spoofing)، عبث (Tampering)، تنصل (Repudiation)، إفشاء (Disclosure)، حجب (DoS)، ترقية صلاحيات (Elevation).' },
+      { t: 'أقل صلاحية (Least Privilege) + مساءلة عبر سجلات التدقيق (Audit Logs)', kind: 'good', pts: 10, why: 'صلاحيات محدودة وتتبّع كامل: الضرر محدود والمسؤول معروف.' },
+      { t: 'خزنة أسرار (Secrets Vault) مركزية بصلاحيات وتدوير', kind: 'good', pts: 10, why: 'الأسرار تعيش في مكان واحد محصّن — لا في الشيفرة ولا الملفات المشتركة.' },
+      { t: 'دفاع في العمق (Defense in Depth) بطبقات مستقلة', kind: 'good', pts: 10, why: 'جدار شبكي + ضوابط تطبيق + صلاحيات + مراقبة: سقوط طبقة لا يعني السقوط الكامل.' },
+      { t: 'سجلات أحداث (Logging) + تنبيهات أمنية فورية (Alerts)', kind: 'good', pts: 8, why: 'الاكتشاف المبكر نصف الأمان — بلا مراقبة تعيش الثغرة شهورًا.' },
+      { t: 'فحص وتحديث اعتماديات (Dependencies) ضمن كل بناء', kind: 'good', pts: 8, why: 'يمنع دخول مكوّن معروف الثغرات من الأصل.' },
+      { t: 'اختبار أمني آلي (Security Testing) ضمن كل إصدار', kind: 'good', pts: 8, why: 'اختبارات متكررة مع كل تغيير — لا فحص واحد قبل موعد بعيد.' },
+      { t: 'افتراضيات مغلقة (Least Functionality): أقل وظائف ممكنة', kind: 'good', pts: 6, why: 'كل ميزة غير مفعّلة هي سطح هجوم لم يوجد.' },
+      { t: 'اختبار اختراق (Pen Test) سريع يوم الإطلاق بدل المراجعات', kind: 'bad', pts: 0, why: 'تحقق متأخر لا يبني أمانًا: النتائج تصل بعد أن يكون كل شيء مجمّد.' },
+      { t: 'تعميم صلاحيات المدير على الفريق لسرعة الصيانة', kind: 'bad', pts: 0, why: 'أقل صلاحية تُهدم من الباب الرئيسي — أكبر موسع لسطح الهجوم.' },
+      { t: 'حفظ الأسرار في ملف تكوين داخل المستودع', kind: 'bad', pts: 0, why: 'سر منكور ينتشر مع كل نسخة وسجل ونسخة احتياطية.' },
+      { t: 'تسجيل كلمات المرور «مؤقتًا» للتشخيص', kind: 'bad', pts: 0, why: 'خزينة أسرار جديدة تُسرق مرة واحدة — إلغاء كامل لمبدأ السجلات السليمة.' },
+      { t: 'الثقة بمستخدمي الشبكة الداخلية دون تحقق (Implicit Trust)', kind: 'bad', pts: 0, why: 'الحساب الداخلي المخترق أشيع بوابة اختراق — «داخلي» ليس ضابطًا أمنيًا.' },
+      { t: 'واجهات إدارية مكشوفة بغرض راحة الفريق', kind: 'bad', pts: 0, why: 'أمانٌ بالتخفي ينهار أمام أول ماسح آلي للمسارات الشائعة.' }
+    ],
+    lesson: 'الأمان درجة تراكمية: طبقات دفاع + أقل صلاحية + مراقبة = تصميم يقف وحده.' }
+];
+
+__C.WK = [
+  { t: 'مصادقة ثنائية (2FA) من اليوم الأول', kind: 'good', pts: 12, why: 'أقوى ضابط ضد سرقة كلمات المرور' },
+  { t: 'تحقق من المدخلات في الخادم (Input Validation)', kind: 'good', pts: 12, why: 'خط الدفاع الأخير ضد الحقن' },
+  { t: 'نمذجة تهديدات (Threat Modeling) عند التصميم', kind: 'good', pts: 10, why: 'جرّد المخاطر قبل بنائها' },
+  { t: 'أقل صلاحية (Least Privilege) لكل دور', kind: 'good', pts: 10, why: 'الضرر المحتمل يبقى محدودًا' },
+  { t: 'خزنة أسرار (Secrets Vault) مركزية', kind: 'good', pts: 10, why: 'الأسرار في مكان واحد محصّن' },
+  { t: 'دفاع في العمق (Defense in Depth)', kind: 'good', pts: 10, why: 'سقوط طبقة لا يُسقط النظام' },
+  { t: 'سجلات + تنبيهات (Logging & Alerts)', kind: 'good', pts: 8, why: 'اكتشاف مبكر بدل مفاجآت متأخرة' },
+  { t: 'تحديث اعتماديات (Dependencies) آلي', kind: 'good', pts: 8, why: 'لا مكتبات معروفة الثغرات' },
+  { t: 'فصل الشبكات الداخلية والعامة (Segmentation)', kind: 'good', pts: 8, why: 'الاختراق لا ينتشر أفقًا' },
+  { t: 'اختبار أمني (Security Testing) مع كل إصدار', kind: 'good', pts: 8, why: 'تحقق مستمر لا فحص وحيد' },
+  { t: 'نسخ احتياطية مشفرة (Encrypted Backups)', kind: 'good', pts: 6, why: 'استرجاع مكفول بعد الكوارث' },
+  { t: 'افتراضيات مغلقة (Least Functionality)', kind: 'good', pts: 6, why: 'سطح هجوم أصغر من الأصل' },
+  { t: 'أسرار داخل الشيفرة (Hardcoded) «مؤقتًا»', kind: 'bad', pts: 0, why: 'سر منكور ينتشر مع كل نسخة' },
+  { t: 'حساب admin مشترك', kind: 'bad', pts: 0, why: 'بلا مساءلة ولا تتبع' },
+  { t: 'واجهة إدارة مكشوفة افتراضيًا', kind: 'bad', pts: 0, why: 'أول ما تجربه الماسحات الآلية' },
+  { t: 'تأجيل الأمان لما بعد الاستقرار', kind: 'bad', pts: 0, why: '«لاحقًا» تعني غالبًا أبدًا' },
+  { t: 'تسجيل كلمات المرور للتشخيص', kind: 'bad', pts: 0, why: 'خزينة أسرار تُسرق مرة واحدة' },
+  { t: 'الثقة بالشبكة الداخلية دون تحقق (Implicit Trust)', kind: 'bad', pts: 0, why: 'الداخل المخترق أشيع البوابات' }
+];
+
+  return __C;
+})(),
+  en: (function () {
+  var __C = {};
+/* ===== Secure by Design — English strings + rounds ===== */
+__C.STR = {
+  docTitle: 'Secure by Design — Cybersecurity Training',
+  topCase: 'Case File #02 — Secure by Design',
+  title: '🏗️ Secure by Design',
+  sub: 'Secure by Design — Cybersecurity Training',
+  intro1: '12 rounds: real design decisions for a new services portal — from the requirements room to launch day.',
+  intro2: 'After every decision you get the full analysis: why this option is secure by design, and what collapses when you patch late.',
+  namePh: 'Security engineer name…',
+  btnStart: 'Start the investigation',
+  btnWorkshop: '🏗️ Free design workshop — try any mix',
+  howtoTitle: 'How to play',
+  howto1: '12 rounds: meeting scenarios, true/false questions, and two interactive design rounds.',
+  howto2: '45 seconds per normal round, 90-120 seconds for the two design rounds.',
+  howto3: 'In design rounds: pick decisions from the list until the security index reaches the target.',
+  hudRoundL: 'Round', hudScoreL: 'Score', hudStreakL: 'Streak',
+  tfTrue: 'True ✓', tfFalse: 'False ✖',
+  vOk: '✔ Correct!', vBad: '✖ Not the best answer — the correct one is highlighted',
+  vTime: '⏱ Time is up — secure decisions are made early, not late',
+  vBoss: '🏆 Design approved with an excellent signature!',
+  btnNext: 'Next round', btnFinish: 'Close the case',
+  r1: 'Legendary Secure-Design Engineer', r2: 'Certified Secure Designer', r3: 'Apprentice Architect', r4: 'Needs another design review',
+  endTitle: 'Case closed!', endLead: 'Well done, {n}. Final verdict:', anonName: 'Detective',
+  endScoreL: 'Score', endCorrectL: 'Correct decisions', reviewTitle: 'Case review — round lessons',
+  replay: 'Play again', endWorkshop: '🏗️ Open the design workshop',
+  best: 'Best',
+  bBank: 'Design decision list — click to add a decision', bSel: 'Your decisions (click one to remove it)',
+  bSubmit: 'Approve the design', bScore: 'Security index', ptsUnit: 'points',
+  bEmpty: '— no decisions yet —', bNeed: 'target',
+  bTotal: 'Total', bNeedPicks: 'minimum decisions:',
+  bPicksHead: 'Too few decisions', bDirtyHead: 'Flawed decisions',
+  bDirty: 'You put a flawed decision into the design — one brittle decision opens a hole that collapses every layer, no matter how high the index.',
+  bTipHead: '💡 Reminder',
+  wkTitle: '🏗️ Free Design Workshop',
+  wkNote: 'Try any mix of design decisions and watch its live effect on the index — no timer, no points: a lab for understanding.',
+  wkBankL: 'Design decisions — click to experiment', wkClear: '🗑️ Start over',
+  wkScoreL: 'Design security index', wkListL: 'Effect of your choices',
+  wkEmpty: 'Nothing picked yet — click a decision to see its effect instantly.',
+  wkBad: 'Brittle design: one flawed decision opens a hole',
+  wkHigh: 'Solid secure design 💪', wkMid: 'Good foundation — add more decisions',
+  wkLow: 'Only a start: the design is still exposed', wkNone: 'Begin by picking a decision',
+  sbBack: '← Back',
+  footer: 'A NISSA awareness tool — National Information Security & Safety Authority, Libya · inspired by Secure by Design principles (CISA guidance & NIST SSDF)'
+};
+
+__C.ROUNDS = [
+  { id: 'sc-kickoff', level: 1, type: 'choice', time: 45,
+    prompt: 'The first meeting for the new “services portal”. The project manager asks you: when do we start caring about security?',
+    options: [
+      { correct: false, text: 'A week before launch: a quick penetration test settles it' },
+      { correct: true,  text: 'In the requirements themselves: threat modeling before a single line of code' },
+      { correct: false, text: 'After launch: we wait for user feedback and reports' }
+    ],
+    fb: { items: [
+      { ok: 1, head: 'Security is a design requirement, not a later phase', text: 'Secure by Design starts in the requirements room: what is the sensitive data? Who reaches it? What is the worst scenario?' },
+      { ok: 0, head: 'Fixing costs multiply every phase', text: 'The same flaw: fixing it in requirements costs 1, in development 10, after launch 100 — a well-known software engineering law.' },
+      { ok: 0, head: 'A penetration test verifies, it does not build', text: 'A pre-launch test finds flaws after they are already embedded in the foundation — late treatment, not secure design.' }
+    ] },
+    lesson: 'Security starts in the requirements room — not in launch week.' },
+
+  { id: 'tf-bolton', level: 1, type: 'tf', time: 45,
+    prompt: 'True or false?',
+    statement: '“We add security right before launch: by then the team understands the whole system, so it costs less and works better.”',
+    answer: false,
+    fb: { items: [
+      { ok: 1, head: 'That is “bolting on” — the opposite of Secure by Design', text: 'Wrong decisions about permissions, data storage and trust are embedded in the foundation; late understanding does not uproot them.' },
+      { ok: 0, head: 'Patching under deadline pressure', text: 'Last-minute changes are written in a rush on frozen code, generating new bugs and unintended holes.' },
+      { ok: 0, head: 'Higher cost, not lower', text: 'What was one line in a requirements document becomes a full re-architecture after two months of development.' }
+    ] },
+    lesson: 'Security bolted on at the last minute costs more and protects less.' },
+
+  { id: 'sc-leastpriv', level: 1, type: 'choice', time: 45,
+    prompt: 'The new HR portal is about to go live. Support proposes: “We open every account with full permissions from day one, so promotion requests never slow us down.” What is the secure alternative?',
+    options: [
+      { correct: false, text: 'Agreed — full permissions for everyone from day one' },
+      { correct: true,  text: 'Least privilege per role, with documented request-based elevation when needed' },
+      { correct: false, text: 'One shared manager account for the whole team to speed things up' }
+    ],
+    fb: { items: [
+      { ok: 1, head: 'Least privilege principle', text: 'A hacked account with limited permissions = limited damage; a hacked account with full permissions = total catastrophe.' },
+      { ok: 0, head: 'Shared accounts erase accountability', text: 'No record says “who” did “what” — in any investigation, that is a complete escape from responsibility.' },
+      { ok: 0, head: 'Documented elevation gives the same speed', text: 'A one-minute request widens permissions when needed — without leaving every door wide open forever.' }
+    ] },
+    lesson: 'Open with least privilege — widen on documented request, not by default.' },
+
+  { id: 'sc-defaults', level: 1, type: 'choice', time: 45,
+    prompt: 'Before delivering the new reporting module, you found the admin and diagnostics interface enabled by default “to ease testing”. What is the secure decision?',
+    options: [
+      { correct: false, text: 'Keep it enabled — only our team knows the link' },
+      { correct: true,  text: 'Disable it by default, and enable it only through an explicit documented configuration' },
+      { correct: false, text: 'Block the link from search engines and bind it to an obscure name' }
+    ],
+    fb: { items: [
+      { ok: 1, head: 'Secure defaults', text: 'The product must be safe the moment it first runs — it must not depend on users “remembering to lock the door”.' },
+      { ok: 0, head: 'People never change defaults', text: 'Most users run the system as shipped: what ships open stays open, and what ships closed stays closed.' },
+      { ok: 0, head: 'Hiding from search engines is security by obscurity', text: 'Automated scanners try common paths (/admin and friends) without any search engine — obscurity falls at the first scan.' }
+    ] },
+    lesson: 'Secure default: nothing stays open except what must be open.' },
+
+  { id: 'sc-validate', level: 2, type: 'choice', time: 45,
+    prompt: 'The portal search form accepts any input. The developer says: “We sanitize input in the browser interface, and that is enough.” What is the correct assessment?',
+    options: [
+      { correct: false, text: 'Correct — interface sanitization protects us, and users only ever see their own page' },
+      { correct: true,  text: 'Validation must live on the server with allow-lists per field — the interface is a UX improvement only' },
+      { correct: false, text: 'Our users are internal and trusted — no validation needed' }
+    ],
+    fb: { items: [
+      { ok: 1, head: 'The server is the last line of defense', text: 'Any attacker can send a request straight to the server, bypassing your page entirely: the interface is decoration, the real guard is behind it.' },
+      { ok: 0, head: 'Allow-lists beat block-lists', text: 'Permit only the known (numbers? dates? specific values?) — instead of chasing every attack format one by one.' },
+      { ok: 0, head: 'Insider trust is not a control', text: 'A hacked internal account is the most common breach doorway — “trusted” is not a control.' }
+    ] },
+    lesson: 'Always validate on the server with an allow-list — the interface is experience, not protection.' },
+
+  { id: 'tf-obscurity', level: 2, type: 'tf', time: 45,
+    prompt: 'True or false?',
+    statement: '“Hiding the admin page from search engines and giving it an obscure link replaces protecting it with a strong password and two-factor authentication.”',
+    answer: false,
+    fb: { items: [
+      { ok: 1, head: 'Security by obscurity is an illusion', text: 'Automated scanners try thousands of common paths on every internet address automatically — with no search engine involved.' },
+      { ok: 0, head: 'Real protection', text: 'Strong authentication + access control + monitoring logs: these actually stop the attacker after reaching the door.' },
+      { ok: 0, head: 'Obscurity is only an extra layer', text: 'Use it to add depth — but alone it is worth nothing against a scanner that runs day and night.' }
+    ] },
+    lesson: 'Obscurity is not access control: hide the details, but actually guard the door.' },
+
+  { id: 'sc-secrets', level: 2, type: 'choice', time: 45,
+    prompt: 'You found the database password written inside a source file “temporarily until we tune the system”. What is the correct step?',
+    options: [
+      { correct: false, text: 'Leave it — the repository is internal and only the team can reach it' },
+      { correct: true,  text: 'Remove it immediately, rotate it since it is exposed, and move it to a secrets vault or protected environment variables' },
+      { correct: false, text: 'Move it to a shared network file the team can open when needed' }
+    ],
+    fb: { items: [
+      { ok: 1, head: 'Every secret in code is a burned secret', text: 'It spreads into backups, logs, deployments and server memory — deleting the file does not erase what systems already copied.' },
+      { ok: 0, head: 'Rotation is mandatory even “internally”', text: 'Leaks happen from the inside too: a former colleague, a stolen laptop, a repository copied outside — an exposed secret counts as burned.' },
+      { ok: 0, head: 'A shared file just relocates the risk', text: 'Secrets live in a central vault with scoped access and periodic rotation — not in code and not in shared folders.' }
+    ] },
+    lesson: 'Secrets live in a vault, not in code — and rotate on any exposure.' },
+
+  { id: 'build-portal', level: 2, type: 'build', time: 90,
+    prompt: 'The big design meeting: approve the decision list for the “services portal” so the security index reaches at least 55 points — with zero flawed decisions.',
+    goal: 'Target: security index ≥ 55 • at least 6 decisions • zero flawed decisions.',
+    minPicks: 6, target: 55, boss: false,
+    tip: 'Every security decision taken early costs hours in design; the same decision after launch costs weeks of patching and guarding.',
+    bank: [
+      { t: 'Two-factor authentication from day one', kind: 'good', pts: 12, why: 'The single strongest control against password theft — designing it in from the start is ten times cheaper than retrofitting.' },
+      { t: 'Server-side input validation with allow-lists', kind: 'good', pts: 12, why: 'The last line of defense against injection and forged requests — the interface does not count as protection.' },
+      { t: 'Least privilege per functional role', kind: 'good', pts: 10, why: 'A hacked limited account means limited damage — the principle of shrinking the attack surface.' },
+      { t: 'Audit logs without secrets', kind: 'good', pts: 8, why: 'Who did what, from where — the basis of any investigation, plus automatic alerts for odd behavior.' },
+      { t: 'Automatic dependency updates in the build', kind: 'good', pts: 8, why: 'Libraries with known vulnerabilities get exploited within days of the advisory.' },
+      { t: 'Segmenting internal from public network', kind: 'good', pts: 8, why: 'An extra defense layer: breaching one part does not mean reaching everything.' },
+      { t: 'Encrypted, tested backups', kind: 'good', pts: 6, why: 'Recovery is part of security — an unencrypted backup is a fresh target.' },
+      { t: 'Closed-by-default secure configuration', kind: 'good', pts: 6, why: 'Only what is needed runs and shows: least functionality, fewest doors.' },
+      { t: 'Password inside the code file “temporarily”', kind: 'bad', pts: 0, why: 'A burned secret spreading into every copy and log — the first thing attackers hunt in leaked repositories.' },
+      { t: 'Admin interface enabled by default “for convenience”', kind: 'bad', pts: 0, why: 'An exposed admin path: automated scanners probe it automatically.' },
+      { t: 'Shared admin account for the team', kind: 'bad', pts: 0, why: 'No accountability, no tracing — and it cannot be disabled when any member leaves.' },
+      { t: 'Postponing security “until after stabilization”', kind: 'bad', pts: 0, why: '“Later” in security usually means never — and that is not the Secure by Design philosophy.' }
+    ],
+    lesson: 'A secure portal is the sum of small decisions taken early and cheaply.' },
+
+  { id: 'sc-dependency', level: 2, type: 'choice', time: 45,
+    prompt: 'A third-party library used by the payments system got an urgent security update. Your colleague says: “It works fine for us — do not touch what is not broken.” What do you think?',
+    options: [
+      { correct: false, text: 'Ship as is — what does not break needs no fixing' },
+      { correct: true,  text: 'Update immediately, with periodic dependency vulnerability scans built into the pipeline' },
+      { correct: false, text: 'Wait until we hear of an actual problem elsewhere, then decide' }
+    ],
+    fb: { items: [
+      { ok: 1, head: 'Known vulnerabilities get exploited automatically', text: 'After a CVE advisory, exploitation tools become ready within days — “works fine” does not mean “not exploited”.' },
+      { ok: 0, head: 'Security of the development cycle itself', text: 'Automatic scanning inside the build pipeline blocks vulnerable dependencies from entering in the first place — secure by design for the process.' },
+      { ok: 0, head: 'Waiting for “someone else problem” is gambling', text: 'You might be the first actual incident — and discovery then arrives with a real invoice.' }
+    ] },
+    lesson: 'Automatically updated dependencies = security designed into the development cycle.' },
+
+  { id: 'sc-failsecure', level: 3, type: 'choice', time: 45,
+    prompt: 'During an internal test, the two-factor authentication server crashed momentarily. How should the login system behave under Secure by Design?',
+    options: [
+      { correct: false, text: 'Temporarily allow password-only login until the server recovers — availability first' },
+      { correct: true,  text: 'Fail secure: deny login with a clear message and fire an immediate alert to the team' },
+      { correct: false, text: 'Halt the entire portal indefinitely with no alert' }
+    ],
+    fb: { items: [
+      { ok: 1, head: 'Fail-secure', text: 'When in doubt, close the door rather than open it wider: a controlled, messaged denial beats an open gate.' },
+      { ok: 0, head: 'Fail-open is a gift to attackers', text: 'Whoever can knock down the auth server on purpose rolls the portal back to password-only protection — a backdoor we built ourselves.' },
+      { ok: 0, head: 'Blind total shutdown is not the answer either', text: 'Clear partial denial plus instant alert balances availability and security — running with no alarm is surrender.' }
+    ] },
+    lesson: 'On failure: close securely and alert — never open wide.' },
+
+  { id: 'sc-logging', level: 3, type: 'choice', time: 45,
+    prompt: 'The auditor asked to document every login attempt in the portal. Which design meets the request without betraying security?',
+    options: [
+      { correct: false, text: 'No logs — protecting employee privacy and their data' },
+      { correct: false, text: 'A complete log of everything, even the passwords typed “to ease diagnosis”' },
+      { correct: true,  text: 'Event logs without secrets: who, when, from where — with automatic alerts for abnormal behavior' }
+    ],
+    fb: { items: [
+      { ok: 1, head: 'Log events, never secrets', text: 'Identity, time, address and failed attempts — that is the eye of investigation, with nothing stealable inside.' },
+      { ok: 0, head: 'Logging passwords is a designed catastrophe', text: 'Every log file becomes a new secrets vault stolen in one shot — no sound design does it.' },
+      { ok: 0, head: 'No logs = no investigation', text: 'Monitoring is part of secure design: it shortens discovery time from months to minutes.' }
+    ] },
+    lesson: 'Log events, not secrets — and wire them to instant alerts.' },
+
+  { id: 'build-boss', level: 3, type: 'build', time: 120,
+    prompt: 'Final launch: review the decision list for the “services portal” to reach a security index of at least 70 — a final approval round in front of the security committee.',
+    goal: 'Target: security index ≥ 70 • at least 7 decisions • zero flawed decisions.',
+    minPicks: 7, target: 70, boss: true,
+    tip: 'One hour of threat modeling on the whiteboard saves months of post-launch patching — always start there.',
+    bank: [
+      { t: 'Mandatory 2FA for every account', kind: 'good', pts: 12, why: 'The first control against stolen credentials — built from day one, never glued on later.' },
+      { t: 'Server-side input validation with allow-lists', kind: 'good', pts: 12, why: 'Protection against injection and forged requests on the last line of defense.' },
+      { t: 'Threat modeling (STRIDE) at design time', kind: 'good', pts: 10, why: 'Inventory threats before building them: spoofing, tampering, repudiation, disclosure, denial, elevation.' },
+      { t: 'Least privilege + audit-log accountability', kind: 'good', pts: 10, why: 'Limited permissions and full tracing: bounded damage and a known responsible party.' },
+      { t: 'Central secrets vault with rotation', kind: 'good', pts: 10, why: 'Secrets live in one hardened place — not in code or shared files.' },
+      { t: 'Defense in depth (independent layers)', kind: 'good', pts: 10, why: 'Network wall + app controls + permissions + monitoring: one layer falling does not mean total collapse.' },
+      { t: 'Event logs + instant security alerts', kind: 'good', pts: 8, why: 'Early detection is half of security — without monitoring a hole can live for months.' },
+      { t: 'Dependency scanning in every build', kind: 'good', pts: 8, why: 'Blocks components with known vulnerabilities from ever entering.' },
+      { t: 'Automated security testing in every release', kind: 'good', pts: 8, why: 'Repeating tests with every change — not one audit before a far-off date.' },
+      { t: 'Closed defaults: least possible functionality', kind: 'good', pts: 6, why: 'Every disabled feature is attack surface that never existed.' },
+      { t: 'Quick pen-test on launch day instead of reviews', kind: 'bad', pts: 0, why: 'Late verification builds nothing: the results arrive after everything is frozen.' },
+      { t: 'Manager permissions for the whole team for maintenance speed', kind: 'bad', pts: 0, why: 'Least privilege demolished through the front door — the biggest attack-surface multiplier.' },
+      { t: 'Secrets in a config file inside the repository', kind: 'bad', pts: 0, why: 'A burned secret spreading with every copy, log and backup.' },
+      { t: 'Logging passwords “temporarily” for diagnosis', kind: 'bad', pts: 0, why: 'A new secrets vault stolen in one shot — total betrayal of sound logging.' },
+      { t: 'Trusting internal network users without validation', kind: 'bad', pts: 0, why: 'The hacked internal account is the most common breach door — “internal” is not a control.' },
+      { t: 'Exposed admin interfaces for team convenience', kind: 'bad', pts: 0, why: 'Security by obscurity that collapses at the first automated path scan.' }
+    ],
+    lesson: 'Security is cumulative: layered defenses + least privilege + monitoring = a design that stands alone.' }
+];
+
+__C.WK = [
+  { t: 'Two-factor auth from day one', kind: 'good', pts: 12, why: 'The strongest control against password theft' },
+  { t: 'Server-side input validation', kind: 'good', pts: 12, why: 'Last line of defense against injection' },
+  { t: 'Threat modeling at design time', kind: 'good', pts: 10, why: 'Inventory risks before building them' },
+  { t: 'Least privilege per role', kind: 'good', pts: 10, why: 'Potential damage stays bounded' },
+  { t: 'Central secrets vault', kind: 'good', pts: 10, why: 'Secrets in one hardened place' },
+  { t: 'Defense in depth (layers)', kind: 'good', pts: 10, why: 'One layer falling does not fell the system' },
+  { t: 'Logs + instant alerts', kind: 'good', pts: 8, why: 'Early detection instead of late surprises' },
+  { t: 'Automatic dependency updates', kind: 'good', pts: 8, why: 'No libraries with known holes' },
+  { t: 'Internal/public network segmentation', kind: 'good', pts: 8, why: 'Breaches do not spread sideways' },
+  { t: 'Security testing with every release', kind: 'good', pts: 8, why: 'Continuous verification, not a single audit' },
+  { t: 'Encrypted backups', kind: 'good', pts: 6, why: 'Recovery guaranteed after disasters' },
+  { t: 'Closed defaults (least functionality)', kind: 'good', pts: 6, why: 'A smaller attack surface from the start' },
+  { t: 'Secrets inside code “temporarily”', kind: 'bad', pts: 0, why: 'A burned secret spread with every copy' },
+  { t: 'Shared admin account', kind: 'bad', pts: 0, why: 'No accountability, no tracing' },
+  { t: 'Admin interface exposed by default', kind: 'bad', pts: 0, why: 'The first thing automated scanners probe' },
+  { t: 'Postponing security “until stable”', kind: 'bad', pts: 0, why: '“Later” usually means never' },
+  { t: 'Logging passwords for diagnosis', kind: 'bad', pts: 0, why: 'A secrets vault stolen in one shot' },
+  { t: 'Trusting the internal network without validation', kind: 'bad', pts: 0, why: 'The hacked insider is the most common doorway' }
+];
+
+  return __C;
+})()
+};
+
+</script>
+<script>
+/* ===== Secure by Design — bilingual engine (data comes from PW_L10N) ===== */
+(function () {
+  'use strict';
+  var L10N = window.PW_L10N;
+  var LANG = 'ar', S = null, R = null, WK = null;
+  var $ = function (id) { return document.getElementById(id); };
+
+  function refreshLangButtons() {
+    var bs = document.querySelectorAll('.langsw [data-lang]');
+    for (var i = 0; i < bs.length; i++) {
+      bs[i].classList.toggle('on', bs[i].getAttribute('data-lang') === LANG);
+    }
+  }
+
+  function resetGame() {
+    stopT();
+    state = { i: 0, deck: [], score: 0, streak: 0, correct: 0, tLeft: 0, tMax: 1, tid: null,
+              build: null, answered: false };
+    wkSel = [];
+  }
+
+  function setLang(l) {
+    if (!L10N[l]) return;
+    LANG = l;
+    S = L10N[l].STR; R = L10N[l].ROUNDS; WK = L10N[l].WK;
+    document.documentElement.lang = l;
+    document.documentElement.dir = (l === 'ar') ? 'rtl' : 'ltr';
+    try { localStorage.setItem('sbsdLang', l); } catch (e) {}
+    resetGame();
+    localize();
+    refreshLangButtons();
+    refreshBest();
+    show('scrStart');
+  }
+
+  /* ---------- state ---------- */
+  var state = { i: 0, deck: [], score: 0, streak: 0, correct: 0, tLeft: 0, tMax: 1, tid: null,
+                build: null, answered: false };
+  var name = '';
+
+  function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+
+  function buildDeck() {
+    var lv = { 1: [], 2: [], 3: [] };
+    for (var i = 0; i < R.length; i++) lv[R[i].level].push(R[i]);
+    return shuffle(lv[1]).concat(shuffle(lv[2])).concat(shuffle(lv[3]));
+  }
+
+  /* ---------- screens ---------- */
+  function show(id) {
+    var scr = document.querySelectorAll('.screen');
+    for (var i = 0; i < scr.length; i++) scr[i].classList.remove('on');
+    $(id).classList.add('on');
+    window.scrollTo(0, 0);
+  }
+
+  /* ---------- timer ---------- */
+  function startT(sec) {
+    stopT();
+    state.tMax = sec; state.tLeft = sec; state.answered = false;
+    $('timerWrap').classList.remove('low');
+    $('timFill').style.width = '100%';
+    state.tid = setInterval(function () {
+      state.tLeft -= 0.1;
+      if (state.tLeft <= 5) $('timerWrap').classList.add('low');
+      if (state.tLeft <= 0) { state.tLeft = 0; stopT(); timeout(); }
+      $('timFill').style.width = Math.max(0, state.tLeft / state.tMax * 100) + '%';
+    }, 100);
+  }
+  function stopT() { if (state.tid) { clearInterval(state.tid); state.tid = null; } }
+
+  function timeout() {
+    if (state.answered) return;
+    var r = state.deck[state.i];
+    if (r.type === 'build') { submitBuild(true); return; }
+    var opts = document.querySelectorAll('.opt');
+    for (var i = 0; i < opts.length; i++) { opts[i].disabled = true; if (opts[i]._opt && opts[i]._opt.correct) opts[i].classList.add('right'); }
+    state.streak = 0;
+    reveal(r, false, true);
+  }
+
+  /* ---------- render round ---------- */
+  function renderRound() {
+    var r = state.deck[state.i];
+    $('hudQ').textContent = (state.i + 1) + '/' + state.deck.length;
+    $('hudScore').textContent = String(state.score);
+    $('hudStreak').textContent = state.streak >= 2 ? '🔥 ×' + state.streak : '—';
+    var card = $('roundCard'); card.innerHTML = ''; card.className = 'card';
+    $('fbPanel').hidden = true; $('btnNext').hidden = true;
+    if (r.type === 'tf') renderTF(r, card);
+    else if (r.type === 'build') renderBuild(r, card);
+    else renderChoice(r, card);
+    startT(r.time || 45);
+  }
+
+  function el(tag, cls, txt) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (txt !== undefined && txt !== null) e.textContent = txt;
+    return e;
+  }
+
+  function renderChoice(r, card) {
+    card.appendChild(el('div', 'prompt', r.prompt));
+    for (var i = 0; i < r.options.length; i++) {
+      var o = el('button', 'opt', r.options[i].text);
+      o._opt = r.options[i];
+      o.addEventListener('click', function () { pick(this._opt, this); });
+      card.appendChild(o);
+    }
+  }
+
+  function renderTF(r, card) {
+    card.appendChild(el('div', 'prompt', r.prompt));
+    card.appendChild(el('div', 'statement', r.statement));
+    var bT = el('button', 'opt tfb', S.tfTrue); bT._opt = { correct: r.answer === true };
+    var bF = el('button', 'opt tfb', S.tfFalse); bF._opt = { correct: r.answer === false };
+    bT.addEventListener('click', function () { pick(this._opt, this); });
+    bF.addEventListener('click', function () { pick(this._opt, this); });
+    card.appendChild(bT); card.appendChild(bF);
+  }
+
+  /* ---------- design-builder round ---------- */
+  function shuffled(arr) { /* Fisher-Yates: fresh random order per render,
+                              so good/bad decisions can't be guessed by position */
+    var a = arr.slice();
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+  function renderBuild(r, card) {
+    state.build = { sel: [], r: r };
+    card.appendChild(el('div', 'prompt', r.prompt));
+    card.appendChild(el('div', 'goal', r.goal));
+    card.appendChild(el('div', 'lbl', S.bBank));
+    var bank = el('div', 'bank');
+    shuffled(r.bank).forEach(function (c) {
+      var chip = el('button', 'wchip', c.t);
+      chip._c = c;
+      chip.addEventListener('click', function () {
+        var b = state.build;
+        if (b.sel.some(function (x) { return x.t === c.t; })) return;
+        if (b.sel.length >= 12) return;
+        b.sel.push(c);
+        drawBuild();
+      });
+      bank.appendChild(chip);
+    });
+    card.appendChild(bank);
+    card.appendChild(el('div', 'lbl', S.bSel));
+    var line = el('div', 'wline'); line.id = 'wline';
+    card.appendChild(line);
+    var m = el('div', 'meter'); m.id = 'bmeter'; var mi = el('i'); mi.id = 'bmFill'; m.appendChild(mi);
+    card.appendChild(m);
+    var ro = el('div', 'readout');
+    var sp = el('span', null, S.bScore + ': '); var bb = el('b', null, '0'); bb.id = 'bScore'; sp.appendChild(bb);
+    ro.appendChild(sp);
+    card.appendChild(ro);
+    var bt = el('button', 'btn primary wide', S.bSubmit); bt.id = 'btnBuild'; bt.disabled = true;
+    bt.addEventListener('click', function () { submitBuild(false); });
+    card.appendChild(bt);
+    drawBuild();
+  }
+
+  function buildStats() {
+    var b = state.build, pts = 0, bads = 0;
+    b.sel.forEach(function (c) { if (c.kind === 'good') pts += c.pts; else bads++; });
+    return { pts: pts, bads: bads, picks: b.sel.length };
+  }
+
+  function drawBuild() {
+    var b = state.build, line = $('wline');
+    line.innerHTML = '';
+    if (!b.sel.length) line.appendChild(el('span', 'bempty', S.bEmpty));
+    b.sel.forEach(function (c, idx) {
+      var chip = el('button', 'wchip sel', c.t);
+      chip.addEventListener('click', function () { b.sel.splice(idx, 1); drawBuild(); });
+      line.appendChild(chip);
+    });
+    var st = buildStats();
+    var target = b.r.target;
+    $('bScore').textContent = st.pts + ' ' + S.ptsUnit;
+    $('bmeter').className = 'meter ' + (st.pts >= target ? 'good' : (st.pts >= target * 0.6 ? 'mid' : ''));
+    $('bmFill').style.width = Math.min(100, st.pts / Math.max(1, target) * 100) + '%';
+    $('btnBuild').disabled = st.picks < b.r.minPicks;
+    var bank = document.querySelectorAll('.bank .wchip');
+    for (var i = 0; i < bank.length; i++) {
+      var used = b.sel.some(function (c) { return c.t === bank[i]._c.t; });
+      bank[i].disabled = used; bank[i].style.opacity = used ? 0.35 : 1;
+    }
+  }
+
+  function submitBuild(timedOut) {
+    if (state.answered) return;
+    var b = state.build, r = b.r;
+    var st = buildStats();
+    var ok = !timedOut && st.picks >= r.minPicks && st.bads === 0 && st.pts >= r.target;
+    if (ok) { state.streak++; state.correct++; state.score += 100 + Math.round(50 * state.tLeft / state.tMax) + (state.streak - 1) * 10; }
+    else state.streak = 0;
+    stopT();
+    reveal(r, ok, timedOut, { build: true, st: st });
+  }
+
+  /* ---------- answer / reveal ---------- */
+  function pick(opt, btn) {
+    if (state.answered) return;
+    var r = state.deck[state.i];
+    var opts = document.querySelectorAll('.opt');
+    for (var i = 0; i < opts.length; i++) {
+      opts[i].disabled = true;
+      if (opts[i]._opt && opts[i]._opt.correct) opts[i].classList.add('right');
+    }
+    if (!opt.correct) btn.classList.add('wrongpick');
+    stopT();
+    if (opt.correct) { state.streak++; state.correct++; state.score += 100 + Math.round(50 * state.tLeft / state.tMax) + (state.streak - 1) * 10; }
+    else state.streak = 0;
+    reveal(r, opt.correct, false);
+  }
+
+  function reveal(r, ok, timedOut, extra) {
+    state.answered = true;
+    var v = $('fbVerdict');
+    v.textContent = timedOut ? S.vTime : (ok ? (r.boss && r.type === 'build' ? S.vBoss : S.vOk) : S.vBad);
+    v.className = 'verdict ' + (ok ? 'ok' : 'bad');
+    var list = $('fbItems'); list.innerHTML = '';
+    var items = [];
+
+    if (extra && extra.build) {
+      var st = extra.st;
+      state.build.sel.forEach(function (c) {
+        items.push({ ok: c.kind === 'good' ? 1 : 0, head: c.t,
+                     text: c.why + (c.kind === 'good' ? ' (+' + c.pts + ' ' + S.ptsUnit + ')' : '') });
+      });
+      items.push({ ok: st.pts >= r.target ? 1 : 0, head: S.bTotal,
+                   text: st.pts + ' ' + S.ptsUnit + (st.pts >= r.target ? ' ✓' : ' ✖ — ' + S.bNeed + ' ' + r.target) });
+      if (st.bads) items.push({ ok: 0, head: S.bDirtyHead, text: S.bDirty });
+      if (st.picks < r.minPicks) items.push({ ok: 0, head: S.bPicksHead, text: S.bNeedPicks + ' ' + r.minPicks });
+      items.push({ ok: 1, head: S.bTipHead, text: r.tip });
+    } else {
+      items = r.fb.items.slice(0);
+    }
+
+    items.forEach(function (it, idx) {
+      var li = el('li');
+      var n = el('span', 'n ' + (it.ok ? 'green' : 'red'), String(idx + 1));
+      li.appendChild(n);
+      var tx = el('div', 'itemtxt');
+      if (it.head) tx.appendChild(el('b', null, it.head));
+      tx.appendChild(document.createTextNode(' '));
+      tx.appendChild(el('span', null, it.text));
+      li.appendChild(tx);
+      list.appendChild(li);
+    });
+    $('fbLesson').textContent = '📌 ' + r.lesson;
+    $('hudScore').textContent = String(state.score);
+    $('hudStreak').textContent = state.streak >= 2 ? '🔥 ×' + state.streak : '—';
+    $('fbPanel').hidden = false;
+    $('btnNext').textContent = state.i === state.deck.length - 1 ? S.btnFinish : S.btnNext;
+    $('btnNext').hidden = false;
+    $('fbPanel').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+
+  function next() {
+    if (state.i === state.deck.length - 1) { endGame(); return; }
+    state.i++;
+    renderRound();
+  }
+
+  /* ---------- end ---------- */
+  function endGame() {
+    stopT();
+    var c = state.correct, n = state.deck.length;
+    var rank = c >= 11 ? S.r1 : c >= 8 ? S.r2 : c >= 5 ? S.r3 : S.r4;
+    $('endRank').textContent = rank;
+    $('endLead').textContent = S.endLead.replace('{n}', name || S.anonName);
+    $('endScore').textContent = String(state.score);
+    $('endCorrect').textContent = c + '/' + n;
+    var list = $('rvList'); list.innerHTML = '';
+    state.deck.forEach(function (r, i) {
+      var row = el('div', 'rv');
+      row.appendChild(el('span', 'rvmark ' + (r._ok ? 'ok' : 'bad'), r._ok ? '✔' : '✖'));
+      row.appendChild(el('span', 'rvnum', String(i + 1) + '.'));
+      row.appendChild(el('span', 'rvles', r.lesson));
+      list.appendChild(row);
+    });
+    var prev = loadBest();
+    if (!prev || state.score > prev.score) saveBest({ name: name, score: state.score, correct: c });
+    refreshBest();
+    show('scrEnd');
+  }
+
+  var _reveal = reveal;
+  reveal = function (r, ok, timedOut, extra) { r._ok = ok; _reveal(r, ok, timedOut, extra); };
+
+  /* ---------- best score ---------- */
+  function loadBest() { try { return JSON.parse(localStorage.getItem('sbsdBest') || 'null'); } catch (e) { return null; } }
+  function saveBest(b) { try { localStorage.setItem('sbsdBest', JSON.stringify(b)); } catch (e) {} }
+  function refreshBest() {
+    var b = loadBest(), chip = $('bestChip');
+    if (b) { chip.hidden = false; chip.textContent = '🏆 ' + S.best + ': ' + b.score + ' (' + b.correct + '/' + 12 + ')'; }
+  }
+
+  /* ---------- free design workshop ---------- */
+  var wkSel = [];
+  function wkDraw() {
+    var chips = document.querySelectorAll('#wkBank .wchip');
+    var pts = 0, bads = 0;
+    wkSel.forEach(function (c) { if (c.kind === 'good') pts += c.pts; else bads++; });
+    for (var i = 0; i < chips.length; i++) {
+      chips[i].classList.toggle('sel', wkSel.indexOf(chips[i]._c) >= 0);
+    }
+    $('wkScore').textContent = pts + ' ' + S.ptsUnit;
+    $('wkMeter').className = 'meter ' + (bads ? '' : (pts >= 80 ? 'good' : pts >= 50 ? 'mid' : ''));
+    $('wkFill').style.width = Math.min(100, pts) + '%';
+    var v = $('wkVerdict');
+    v.textContent = bads ? S.wkBad : (pts >= 80 ? S.wkHigh : pts >= 50 ? S.wkMid : pts >= 20 ? S.wkLow : S.wkNone);
+    v.className = 'verdict ' + (bads ? 'bad' : (pts >= 50 ? 'ok' : 'mid'));
+    var list = $('wkList'); list.innerHTML = '';
+    if (!wkSel.length) list.appendChild(el('li', null, S.wkEmpty));
+    wkSel.forEach(function (c) {
+      list.appendChild(el('li', c.kind === 'good' ? 'okli' : 'badli',
+        c.t + ' — ' + c.why + (c.kind === 'good' ? ' (+' + c.pts + ')' : '')));
+    });
+  }
+
+  /* ---------- boot ---------- */
+  function localize() {
+    var els = document.querySelectorAll('[data-str]');
+    for (var i = 0; i < els.length; i++) { var k = els[i].getAttribute('data-str'); if (S[k] !== undefined) els[i].textContent = S[k]; }
+    var phs = document.querySelectorAll('[data-ph]');
+    for (var j = 0; j < phs.length; j++) { var kk = phs[j].getAttribute('data-ph'); if (S[kk] !== undefined) phs[j].placeholder = S[kk]; }
+    document.title = S.docTitle;
+  }
+
+  function start() {
+    name = ($('nameInput').value || '').trim().slice(0, 20);
+    state = { i: 0, deck: buildDeck(), score: 0, streak: 0, correct: 0, tLeft: 0, tMax: 1, tid: null, build: null, answered: false };
+    show('scrGame');
+    renderRound();
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    $('btnStart').addEventListener('click', start);
+    $('btnReplay').addEventListener('click', start);
+    $('btnNext').addEventListener('click', next);
+    var langButtons = document.querySelectorAll('.langsw [data-lang]');
+    for (var lb = 0; lb < langButtons.length; lb++) {
+      langButtons[lb].addEventListener('click', function () { setLang(this.getAttribute('data-lang')); });
+    }
+    var saved = 'ar';
+    try { saved = localStorage.getItem('sbsdLang') || 'ar'; } catch (e) {}
+    if (!L10N[saved]) saved = 'ar';
+    setLang(saved);
+    $('btnWorkshop').addEventListener('click', function () {
+      show('scrWorkshop');
+      var bank = $('wkBank'); bank.innerHTML = '';
+      shuffled(WK).forEach(function (c) {
+        var chip = el('button', 'wchip', c.t);
+        chip._c = c;
+        chip.addEventListener('click', function () {
+          var ix = wkSel.indexOf(c);
+          if (ix >= 0) wkSel.splice(ix, 1); else if (wkSel.length < 12) wkSel.push(c);
+          wkDraw();
+        });
+        bank.appendChild(chip);
+      });
+      wkDraw();
+    });
+    $('btnEndWorkshop').addEventListener('click', function () { $('btnWorkshop').click(); });
+    $('btnBack').addEventListener('click', function () { show('scrStart'); });
+    $('btnWkClear').addEventListener('click', function () { wkSel = []; wkDraw(); });
+  });
+})();
+
+</script>
+</body>
+</html>
