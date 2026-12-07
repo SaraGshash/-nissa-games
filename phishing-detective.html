@@ -169,38 +169,40 @@
     background:linear-gradient(90deg,hsl(186 100% 32%),var(--cyan) 55%,var(--vio)) }
   .track .fill.warn{ background:var(--bad) }
 
-  /* ---------- mail card (glass terminal) ---------- */
-  .mail{ background-color:rgba(10,12,31,.85); color:var(--ink); border-radius:1rem; overflow:hidden;
-    border:1px solid rgba(0,240,255,0.15); box-shadow:0 4px 30px rgba(0,0,0,.35);
-    backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px);
+  /* ---------- mail card (realistic email: white card on the dark shell) ---------- */
+  .mail{ background:#ffffff; color:#202124; border-radius:14px; overflow:hidden;
+    border:1px solid rgba(0,0,0,.10); box-shadow:0 18px 44px rgba(0,0,0,.55), 0 2px 10px rgba(0,0,0,.30);
     animation:slideUp .45s ease }
-  .mail-head{ background:rgba(4,3,17,.65); border-bottom:1px solid rgba(0,240,255,.12); padding:14px 16px 12px;
+  .mail-head{ background:#f6f7fb; border-bottom:1px solid #e3e6ec; padding:14px 18px 12px;
     display:grid; gap:7px }
-  .mrow{ display:flex; gap:10px; font-size:.9rem; align-items:baseline }
-  .mrow .lbl{ flex:none; width:64px; color:var(--dim); text-transform:uppercase; font-size:.68rem;
+  .mrow{ display:flex; gap:10px; font-size:.92rem; align-items:baseline; color:#202124 }
+  .mrow .lbl{ flex:none; width:64px; color:#5f6368; font-weight:600; text-transform:uppercase; font-size:.68rem;
     letter-spacing:.08em; padding-top:2px }
-  html[lang="ar"] .mrow .lbl{ letter-spacing:normal }
+  html[lang="ar"] .mrow .lbl{ letter-spacing:normal; font-size:.76rem }
   .mrow .val{ min-width:0; word-break:break-word; word-break:break-all }
   .mrow .val.mono{ direction:ltr; text-align:start;
     font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
-    font-size:.84rem; color:hsl(231 22% 72%) }
-  .mail-subject{ font-weight:700; font-size:1rem; color:var(--txt) }
-  .mail-body{ padding:16px; font-size:.98rem; color:var(--ink); display:grid; gap:12px }
+    font-size:.84rem; color:#3c4043 }
+  .mail-subject{ font-weight:800; font-size:1.05rem; color:#202124 }
+  .mail-body{ padding:18px; font-size:.98rem; color:#202124; display:grid; gap:12px; line-height:1.9 }
   .mail-body p{ min-width:0; overflow-wrap:break-word }
-  .mail-link{ padding:0 16px 16px }
-  .btn-look{ display:inline-block; background:linear-gradient(135deg,hsl(186 100% 40%),var(--cyan)); color:#040311;
-    border-radius:8px; padding:10px 18px; font-weight:600; font-size:.9rem;
-    box-shadow:0 0 14px rgba(0,229,255,.25) }
-  .url{ direction:ltr; text-align:start; margin-top:8px;
+  .mail-link{ padding:0 18px 18px }
+  .btn-look{ display:inline-block; background:#1a73e8; color:#ffffff;
+    border-radius:8px; padding:11px 22px; font-weight:700; font-size:.92rem;
+    box-shadow:0 1px 3px rgba(26,115,232,.4) }
+  .btn-look:hover{ background:#1765cc }
+  .url{ direction:ltr; text-align:start; margin-top:10px;
     font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
-    font-size:.8rem; color:var(--dim); word-break:break-all }
-  .simnote{ padding:0 16px 12px; color:var(--dim); font-size:.75rem }
+    font-size:.8rem; color:#5f6368; word-break:break-all }
+  .simnote{ padding:10px 18px 12px; color:#80868b; font-size:.75rem;
+    border-top:1px dashed #e3e6ec; margin-top:4px }
 
-  /* warning tokens: hidden until reveal */
-  .tk{ border-bottom:2px solid transparent; border-radius:2px; transition:background .3s }
-  .mail.revealed .tk{ background:var(--flagbg); border-bottom-color:var(--flag) }
-  .tk sup{ font-size:.65em; font-weight:800; color:var(--flag); margin-right:2px }
-  .mail.revealed .mrow .val.mono.flagged{ background:var(--flagbg); outline:2px solid var(--flag);
+  /* warning tokens: hidden until reveal (amber highlights on the white card) */
+  .tk{ border-bottom:2px solid transparent; border-radius:3px; transition:background .3s, box-shadow .3s }
+  .mail.revealed .tk{ background:rgba(244,164,0,.22); border-bottom-color:#E8A03C;
+    box-shadow:0 0 0 1px rgba(232,160,60,.45) }
+  .tk sup{ font-size:.65em; font-weight:800; color:#B26A00; margin:0 2px }
+  .mail.revealed .mrow .val.mono.flagged{ background:rgba(244,164,0,.22); outline:2px solid #E8A03C;
     border-radius:4px; padding:1px 4px }
 
   /* ---------- options ---------- */
@@ -1446,6 +1448,9 @@ window.PH_L10N = {
     $('btnNext').hidden = false;
     $('btnNext').textContent = (state.idx + 1 < state.deck.length) ? S.btnNext : S.btnFinish;
     $('btnNext').focus();
+
+    // keep the annotated email in view so the revealed flags are actually seen
+    $('mailCard').scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
   // floating score popup
