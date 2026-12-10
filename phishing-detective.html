@@ -523,7 +523,7 @@ window.PH_L10N = {
       options: [
         { correct: true,  text: "تصيّد (Phishing) — إن قلقت، افتح تطبيق المصرف بنفسك أو راجع أقرب فرع", why: "صحيح. ذهابك بنفسك إلى القناة الرسمية لا يمكن أن يوقعك في موقع مزيف أبدًا." },
         { correct: false, text: "موثوقة — تنبيهات الأمان يجب التصرف بها فورًا", why: "التصرف السريع هو بالضبط ما يريده المحتال. الإجراء السريع الآمن هو فتح التطبيق الرسمي، لا الرابط." },
-        { correct: false, text: "تصيّد — لكن غيّر كلمة المرور عبر الرابط أولًا", why: "هذا الرابط يقود لصفحة الدخول المزيفة؛ كتابة كلمة مرورك هناك تسلّمها للمحتال." }
+        { correct: false, text: "تصيّد — لكن أفتح الرابط لأتأكد بنفسي أن الصفحة مزيفة", why: "الفضول هو الطُعم نفسه: صفحة الدخول المزيفة موجودة هناك لالتقاط ما تكتبه. لا تحتاج أن تتأكد بنفسك — تطبيق المصرف أو الفرع يكفيان." }
       ]
     },
     {
@@ -578,21 +578,21 @@ window.PH_L10N = {
       subject: "مطلوب تأكيد لمراجعة أمنية لحسابك",
       body: [
         "عزيزي العميل،",
-        "كجزء من مراجعة أمنية مجدولة، أنشأنا رمز تحقق لحسابك: [[552914]].",
-        "[[يرجى الرد على هذا البريد بالرمز]] لنؤكد أن حسابك محمي. [[يبقى حسابك مقيدًا حتى نستلمه]]."
+        "كجزء من مراجعة أمنية مجدولة، [[أرسلنا رمزًا نصيًا (SMS) إلى هاتفك]].",
+        "[[يرجى الرد على هذا البريد برمز الرسالة النصية]] لتأكيد أن حسابك محمي. [[يبقى حسابك مقيدًا حتى نستلمه]]."
       ],
       link: null,
       flags: [
-        "رمز التحقق (OTP) موجود لكي تكتبه أنت في الموقع الرسمي للمصرف — لا أحد شرعي يطلب منك إرسال الرمز إليه.",
-        "الرد يمنح المحتال الرمز ويؤكد أن بريدك نشط.",
+        "رمز وصل إلى هاتفك دون أن تطلب أنت أي عملية؟ وصول رمز غير متوقع هو بذاته جرس إنذار: أحدهم يحاول الدخول بحسابك.",
+        "لا جهة شرعية تطلب منك إرسال رمز التحقق إليها — الرمز يُكتب في تطبيق المصرف أو موقعه الرسمي فقط، ومن يطلبه عبر البريد يريد الدخول بحسابك.",
         "تهديد غامض (يبقى مقيدًا) يدفعك للامتثال دون تحقق."
       ],
-      explain: "هذا احتيال «رمز التحقق»: يحفّز المحتال رمزًا حقيقيًا على حسابك ثم يخدعك لتسليمه له. وصول رمز لم تطلبه هو بذاته إنذار. لا تشارك الرموز مع أي أحد — بمن فيهم «الدعم».",
+      explain: "احتيال «رمز التحقق»: المحتال يحاول الدخول إلى حسابك فيولّد رمزًا حقيقيًا يصلك عبر رسالة نصية، ثم يرسل هذا البريد ليخدعك فيسلّمه الرمز. الرمز الذي يصلك دون طلبك إنذار بحد ذاته — لا ترسله لأي أحد، بمن فيهم «الدعم»، وراجع حسابك من تطبيق المصرف أو الفرع مباشرة.",
       lesson: "لا ترسل رموز التحقق لمرة واحدة لأي أحد أبدًا.",
       options: [
-        { correct: false, text: "موثوقة — المصرف أرسل الرمز، فالرد مجرد تأكيد", why: "الرموز موجودة لإثبات أنك أنت للمصرف. من يطلب منك «إعادة» إرسال رمز يحاول انتحال (Spoofing) شخصيتك." },
+        { correct: false, text: "موثوقة — الرمز وصل إلى هاتفي فعلًا، فالطلب من المصرف نفسه", why: "المحتال نفسه هو من طلب الرمز عندما حاول الدخول بحسابك؛ وصوله إليك لا يثبت أن هذا البريد من مصرفك — ولو رددت به لسلّمت حسابك." },
         { correct: false, text: "تصيّد (Phishing) — رُد برمز خاطئ لتضليل المحتال", why: "فكرة مبتكرة، لكن أي رد يؤكد أن بريدك مراقَب ويدعو لمزيد من المحاولات. الصمت والإبلاغ أفضل." },
-        { correct: true,  text: "تصيّد — لا تشارك رموز التحقق أبدًا؛ راجع حسابك من التطبيق أو الفرع", why: "صحيح. إذا وصلك رمز لم تطلبه، فاعتبره جرس إنذار لا مهمة." }
+        { correct: true,  text: "تصيّد — لا ترسل الرمز لأحد؛ راجع حسابك من تطبيق المصرف أو الفرع مباشرة", why: "صحيح. الرمز الذي يصلك دون أن تطلب عملية هو جرس إنذار لا مهمة عليك إنجازها." }
       ]
     },
     {
@@ -727,7 +727,7 @@ window.PH_L10N = {
       options: [
         { correct: true,  text: "موثوقة — لا روابط ولا طلبات والنطاق مطابق: آمنة", why: "صحيح. لا شيء هنا يمكن أن يؤذيك؛ الرسالة تُعلم فقط." },
         { correct: false, text: "تصيّد (Phishing) — المصارف لا ترسل بريدًا أصلًا، فهذه مزيفة", why: "رسائل الإشعار بلا روابط أمر طبيعي تمامًا. ما لا تفعله المصارف أبدًا هو طلب بيانات الدخول عبر البريد." },
-        { correct: false, text: "لست متأكدًا — رُد واطلب منهم تأكيدًا بأنهم هم", why: "الرد غير ضروري. حين لا يوجد طلب ولا رابط، لا يوجد ما تقع فيه — افتح التطبيق بنفسك فحسب." }
+        { correct: false, text: "لست متأكدًا — أفتح تطبيق المصرف بنفسي وأدخل بياناتي للتحقق من الإيداع", why: "هذا هو التحقق الصحيح: تدخل بنفسك إلى القناة الرسمية. لكن حكم الرسالة يُبنى على عناصرها — لا رابط ولا طلب ونطاق مطابق — فهي موثوقة أصلًا." }
       ]
     },
     {
@@ -766,7 +766,7 @@ window.PH_L10N = {
       options: [
         { correct: false, text: "تصيّد (Phishing) — الرسائل ذات الطابع الرسمي أخطر الأنواع، فهذه مزيّفة بالتأكيد", why: "الشكل الرسمي ليس دليل إدانة ولا براءة — النطاق (gov.ly) والمطلوب (لا شيء) هما الحكم هنا." },
         { correct: true,  text: "موثوقة — النطاق الرسمي gov.ly ولا تطلب مني شيئًا؛ أراجع الجدول بنفسي في البوابة", why: "صحيح. لا يوجد ما يمكن أن يُسرق من إعلان يخبرك بقراءة البوابة بنفسك." },
-        { correct: false, text: "لست متأكدًا — رُد على الرسالة واطلب جدول منطقتي تحديدًا", why: "لا حاجة للرد؛ الرسالة إشعار فقط. البوابة التي تصلها بنفسك هي مصدر الجدول." }
+        { correct: false, text: "لست متأكدًا — أفتح بوابة gov.ly بنفسي من المتصفح وأراجع الجدول هناك", why: "دخولك بنفسك إلى البوابة هو التحقق الصحيح، لكن حكم الرسالة واضح من عناصرها: نطاق gov.ly رسمي ولا تطلب منك شيئًا." }
       ]
     },
     {
@@ -888,7 +888,7 @@ window.PH_L10N = {
       options: [
         { correct: true,  text: "Phishing — if worried, open the bank's app yourself or visit a branch", why: "Correct. Going to the official channel yourself can never land you on a fake site." },
         { correct: false, text: "Legitimate — security alerts should be acted on immediately", why: "Acting fast is exactly what the attacker wants. The safe fast action is opening the official app, not the link." },
-        { correct: false, text: "Phishing — but change your password by clicking the link first", why: "That link leads to the fake login. Typing your password there hands it to the attacker." }
+        { correct: false, text: "Phishing — but open the link to see for myself that the page is fake", why: "Curiosity is the bait itself: the fake login page is there to capture whatever you type. You never need to check it yourself — the bank's app or a branch settles it." }
       ]
     },
     {
@@ -943,21 +943,21 @@ window.PH_L10N = {
       subject: "Confirmation needed for your security review",
       body: [
         "Dear customer,",
-        "As part of a scheduled security review, we generated a verification code for your account: [[552914]].",
-        "[[Please reply to this email with the code]] so we can confirm your account is protected. [[Your account stays limited until we receive it.]]"
+        "As part of a scheduled security review, [[we sent a one-time code to your phone by SMS]].",
+        "[[Please reply to this email with the code from the text message]] so we can confirm your account is protected. [[Your account stays limited until we receive it.]]"
       ],
       link: null,
       flags: [
-        "A one-time code is for YOU to type into the bank's own site — nobody legitimate ever asks you to send a code to them.",
-        "Replying gives the attacker the code AND confirms your address is live.",
+        "A code arrived on your phone for something you never tried to do? An unexpected code is itself an alarm bell: someone is trying to get into your account.",
+        "No legitimate body ever asks you to send a one-time code to them — codes are only typed into the bank's own app or site. Whoever asks for it by email wants to get into your account.",
         "A vague threat (\"stays limited\") pushes you to comply without checking."
       ],
-      explain: "This is the one-time-code scam: attackers trigger a real code on your account, then phish you into handing it over. A code you did not request is itself a warning sign. Never share codes with anyone — including \"support\".",
+      explain: "The one-time-code scam: the attacker tries to sign in to your account, which triggers a real code to your phone by SMS, then this email arrives to talk you into handing it over. A code you did not request is itself a warning sign. Never share codes with anyone — including \"support\" — and check your account in the app or at a branch.",
       lesson: "Never send one-time codes to anyone.",
       options: [
-        { correct: false, text: "Legitimate — the bank sent the code, so replying is just confirming", why: "Codes exist to prove it is YOU to the bank. Anyone asking you to send a code \"back\" is trying to pass as you." },
+        { correct: false, text: "Legitimate — the code really did arrive on my phone, so the request is from the bank", why: "The attacker requested that code themselves while trying to sign in as you; its arrival proves nothing about this email — and replying with it hands over your account." },
         { correct: false, text: "Phishing — reply with a wrong code to confuse the scammer", why: "Creative, but any reply confirms your address is monitored and invites escalation. Silence + report wins." },
-        { correct: true,  text: "Phishing — never share one-time codes; check your account in the app or at a branch", why: "Correct. If a code arrives that you never requested, treat it as an alarm bell, not a task." }
+        { correct: true,  text: "Phishing — never send the code to anyone; check your account in the bank's app or at a branch", why: "Correct. A code that arrives for something you never requested is an alarm bell, not a task." }
       ]
     },
     {
@@ -1092,7 +1092,7 @@ window.PH_L10N = {
       options: [
         { correct: true,  text: "Legitimate — no links, no requests, domain matches: safe", why: "Correct. Nothing here can hurt you; the mail only informs." },
         { correct: false, text: "Phishing — banks never email you at all, so this must be fake", why: "Notification mails without links are completely normal. What banks never do is ask for credentials by email." },
-        { correct: false, text: "Not sure — reply and ask them to confirm it is really them", why: "Replying is unnecessary. When there is no ask and no link, there is nothing to fall for — just open the app yourself." }
+        { correct: false, text: "Not sure — open the bank's app myself, sign in, and check the deposit there", why: "That is the right way to verify: going to the official channel yourself. But the verdict comes from the mail itself — no link, no ask, matching domain — it is legitimate." }
       ]
     },
     {
@@ -1131,7 +1131,7 @@ window.PH_L10N = {
       options: [
         { correct: false, text: "Phishing — official-looking messages are the most dangerous type, so this must be fake", why: "An official look is neither proof nor guilt — the domain (gov.ly) and the ask (nothing) are the verdict here." },
         { correct: true,  text: "Legitimate — the official gov.ly domain and it asks nothing of me; I check the schedule myself on the portal", why: "Correct. There is nothing to steal from a notice that tells you to read the portal yourself." },
-        { correct: false, text: "Not sure — reply to the mail and ask for my area's schedule", why: "No need to reply; the mail is only a notice. The portal you open yourself is the source of the schedule." }
+        { correct: false, text: "Not sure — open gov.ly myself in the browser and check the schedule there", why: "Opening the portal yourself is the right way to verify — but the mail itself is already clean: an official gov.ly domain that asks nothing of you." }
       ]
     },
     {

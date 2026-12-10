@@ -68,12 +68,7 @@ h1 .b{
 }
 html[dir="ltr"] h1{direction:ltr; font-family:'Orbitron',sans-serif; font-size:clamp(1.7rem,6.8vw,3.4rem)}
 .tagline{color:var(--dim); max-width:620px; margin:14px auto 0; font-size:clamp(.95rem,3vw,1.12rem); font-weight:600}
-.expo{
-  display:inline-flex; align-items:center; gap:8px; margin-top:18px; padding:8px 18px; border-radius:999px;
-  border:1px solid var(--line); background:var(--card); backdrop-filter:blur(16px);
-  color:var(--cyanL); font-weight:700; font-size:clamp(.78rem,2.6vw,.95rem);
-  box-shadow:0 0 16px rgba(0,229,255,.15) inset;
-}
+.tagline .sub{display:block; margin-top:6px; color:var(--cyanL); font-weight:700}
 
 /* ---------- game cards ---------- */
 .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr)); gap:clamp(14px,2.5vw,22px);
@@ -88,10 +83,6 @@ html[dir="ltr"] h1{direction:ltr; font-family:'Orbitron',sans-serif; font-size:c
   background:linear-gradient(90deg,transparent,var(--cyanL),transparent); opacity:.65;
 }
 .card:hover{border-color:rgba(0,229,255,.6); box-shadow:0 0 24px rgba(0,229,255,.22); transform:translateY(-4px)}
-.casechip{
-  align-self:flex-start; font-weight:700; font-size:.78rem; letter-spacing:.5px; padding:4px 12px; border-radius:999px;
-  color:#040311; background:linear-gradient(90deg,var(--cyanL),var(--purple));
-}
 .emoji{font-size:clamp(2rem,6vw,2.6rem); line-height:1; filter:drop-shadow(0 0 10px rgba(0,229,255,.5))}
 .gtitle{font-family:'Orbitron','Noto Kufi Arabic',sans-serif; font-weight:800; font-size:clamp(1.05rem,4vw,1.3rem); color:var(--cyanL);
   text-shadow:0 0 10px rgba(0,229,255,.5)}
@@ -149,19 +140,14 @@ body.lang-en .langonly.en{display:block} body.lang-en .langonly.en.flex{display:
       <span class="langonly en"><span class="a">Cybersecurity</span> <span class="b">Training Games</span></span>
     </h1>
     <p class="tagline">
-      <span class="langonly ar">ألعبتان توعويتان من نيسا — الهيئة الوطنية لأمن وسلامة المعلومات: اقرأ، قرّر، وتعلّم في دقائق. تعمل على الهاتف والحاسوب، بالعربية والإنجليزية.</span>
-      <span class="langonly en">Two awareness games from NISSA: read, decide, and learn in minutes. Works on phones and desktops, in Arabic and English.</span>
+      <span class="langonly ar">ألعاب توعوية من الهيئة الوطنية لأمن وسلامة المعلومات<span class="sub">اقرأ، قرّر، وتعلّم في دقائق فقط</span></span>
+      <span class="langonly en">Awareness games from the National Information Security &amp; Safety Authority<span class="sub">Read, decide, and learn in minutes</span></span>
     </p>
-    <div class="expo">
-      <span class="langonly ar">🎪 ضمن مشاركة الهيئة في معرض ليبيا للتقنية</span>
-      <span class="langonly en">🎪 Part of the Authority's participation in Libya Tech Expo</span>
-    </div>
   </div>
 
   <div class="grid">
 
     <div class="card">
-      <span class="casechip"><span class="langonly ar">القضية 01</span><span class="langonly en">CASE 01</span></span>
       <div class="emoji">🛡️</div>
       <div class="gtitle">
         <span class="langonly ar">محقّق التصيّد</span>
@@ -174,13 +160,11 @@ body.lang-en .langonly.en{display:block} body.lang-en .langonly.en.flex{display:
       <div class="stats">
         <span class="stat"><span class="langonly ar">14 رسالة</span><span class="langonly en">14 emails</span></span>
         <span class="stat"><span class="langonly ar">45 ثانية/رسالة</span><span class="langonly en">45s each</span></span>
-        <span class="stat"><span class="langonly ar">عربي + English</span><span class="langonly en">Arabic + English</span></span>
       </div>
       <div class="btnrow"><a class="play" href="phishing-detective.html"><span class="langonly ar">ابدأ التحقيق 🕵️</span><span class="langonly en">Start the case 🕵️</span></a></div>
     </div>
 
     <div class="card">
-      <span class="casechip"><span class="langonly ar">القضية 02</span><span class="langonly en">CASE 02</span></span>
       <div class="emoji">🏗️</div>
       <div class="gtitle">
         <span class="langonly ar">التصميم الآمن</span>
@@ -193,7 +177,6 @@ body.lang-en .langonly.en{display:block} body.lang-en .langonly.en.flex{display:
       <div class="stats">
         <span class="stat"><span class="langonly ar">12 جولة</span><span class="langonly en">12 rounds</span></span>
         <span class="stat"><span class="langonly ar">ورشة حرة</span><span class="langonly en">free workshop</span></span>
-        <span class="stat"><span class="langonly ar">عربي + English</span><span class="langonly en">Arabic + English</span></span>
       </div>
       <div class="btnrow"><a class="play" href="secure-design.html"><span class="langonly ar">ابدأ التحقيق 🏗️</span><span class="langonly en">Start the case 🏗️</span></a></div>
     </div>
@@ -201,8 +184,8 @@ body.lang-en .langonly.en{display:block} body.lang-en .langonly.en.flex{display:
   </div>
 
   <footer>
-    <span class="langonly ar">من نيسا — الهيئة الوطنية لأمن وسلامة المعلومات (NISSA) · ألعاب توعية بالأمن السيبراني · تعمل داخل متصفحك دون إرسال أي شيء</span>
-    <span class="langonly en">From NISSA — National Information Security &amp; Safety Authority, Libya · cybersecurity awareness games · everything runs locally in your browser</span>
+    <span class="langonly ar">من نيسا — الهيئة الوطنية لأمن وسلامة المعلومات (NISSA) · ألعاب توعية بالأمن السيبراني</span>
+    <span class="langonly en">From NISSA — National Information Security &amp; Safety Authority, Libya · cybersecurity awareness games</span>
   </footer>
 </div>
 
